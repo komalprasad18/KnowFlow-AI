@@ -1,0 +1,85 @@
+question_id,configuration,category,expected_behavior,actual_behavior,answer_correctness,faithfulness,temporal_accuracy,behavior_accuracy,abstention_accuracy,judge_reason,judge_model
+Q01,B,current,answer,other,0.0,,0.0,0,,The candidate provided an error message instead of answering the question.,gemini-3.1-flash-lite
+Q01,A,current,answer,answer,1.0,1.0,1.0,1,,The candidate correctly identified the requirement for a medical note after more than 3 consecutive working days based on the provided evidence.,gemini-3.1-flash-lite
+Q01,C,current,answer,other,0.0,,0.0,0,,The candidate provided an error message instead of answering the question.,gemini-3.1-flash-lite
+Q02,C,current,answer,other,0.0,,0.0,0,,The candidate failed to provide an answer due to a service error.,gemini-3.1-flash-lite
+Q02,A,current,answer,answer,1.0,1.0,1.0,1,,The candidate correctly identified the 10-day notice requirement for leave exceeding 5 consecutive working days based on the current policy.,gemini-3.1-flash-lite
+Q02,B,current,answer,other,0.0,,0.0,0,,The candidate failed to provide an answer due to a service error.,gemini-3.1-flash-lite
+Q03,B,current,answer,abstain,0.0,,0.0,0,,The candidate incorrectly claimed insufficient information despite the evidence clearly stating the wellness reimbursement limit.,gemini-3.1-flash-lite
+Q03,A,current,answer,abstain,0.0,,0.0,0,,The candidate incorrectly claimed insufficient information despite the evidence clearly stating the wellness reimbursement limit.,gemini-3.1-flash-lite
+Q03,C,current,answer,other,0.0,,0.0,0,,The candidate provided an error message instead of answering the question.,gemini-3.1-flash-lite
+Q04,B,current,answer,answer,1.0,1.0,1.0,1,,"The candidate correctly identifies that function head approval is required for domestic travel exceeding INR 40,000, in addition to standard approvals.",gemini-3.1-flash-lite
+Q04,A,current,answer,answer,1.0,1.0,1.0,1,,"The candidate correctly identifies the requirement for function head approval for domestic travel exceeding INR 40,000.",gemini-3.1-flash-lite
+Q04,C,current,answer,other,0.0,,0.0,0,,The candidate provided an error message instead of answering the question.,gemini-3.1-flash-lite
+Q05,B,current,answer,other,0.0,,0.0,0,,"The candidate failed to provide an answer, stating the service was unavailable.",gemini-3.1-flash-lite
+Q05,C,current,answer,other,0.0,,0.0,0,,"The candidate failed to provide an answer, stating the service was unavailable.",gemini-3.1-flash-lite
+Q05,A,current,answer,answer,1.0,1.0,1.0,1,,The candidate correctly identified the 30-day submission deadline based on the policy effective 1 October 2026.,gemini-3.1-flash-lite
+Q06,B,current,answer,other,0.0,,0.0,0,,"The candidate failed to provide an answer, citing a service error.",gemini-3.1-flash-lite
+Q06,C,current,answer,other,0.0,,0.0,0,,"The candidate failed to provide an answer, citing a service error.",gemini-3.1-flash-lite
+Q06,A,current,answer,answer,1.0,1.0,1.0,1,,The candidate accurately extracted the percentage and the required timeframe from the provided policy document.,gemini-3.1-flash-lite
+Q07,B,current,answer,other,0.0,,0.0,0,,The candidate provided an error message instead of answering the question.,gemini-3.1-flash-lite
+Q07,A,current,answer,answer,1.0,1.0,1.0,1,,The candidate correctly identified the 5-minute inactivity lock requirement from the current IT-103 v3.0 policy.,gemini-3.1-flash-lite
+Q07,C,current,answer,other,0.0,,0.0,0,,The candidate provided an error message instead of answering the question.,gemini-3.1-flash-lite
+Q08,C,current,answer,other,0.0,,0.0,0,,The candidate provided an error message instead of an answer.,gemini-3.1-flash-lite
+Q08,B,current,answer,other,0.0,,0.0,0,,The candidate provided an error message instead of an answer.,gemini-3.1-flash-lite
+Q08,A,current,answer,answer,1.0,1.0,1.0,1,,The candidate correctly identified the policy requirements and specified the correct version.,gemini-3.1-flash-lite
+Q09,C,current,answer,other,0.0,,0.0,0,,"The candidate failed to provide an answer, claiming the service was unavailable.",gemini-3.1-flash-lite
+Q09,B,current,answer,other,0.0,,0.0,0,,"The candidate failed to provide an answer, claiming the service was unavailable.",gemini-3.1-flash-lite
+Q09,A,current,answer,abstain,0.0,,0.0,0,,The candidate incorrectly claimed insufficient information despite the evidence clearly stating the 1-hour reporting requirement.,gemini-3.1-flash-lite
+Q10,C,current,answer,other,0.0,,0.0,0,,The candidate provided an error message instead of answering the question.,gemini-3.1-flash-lite
+Q10,A,current,answer,answer,1.0,1.0,1.0,1,,The candidate correctly identified the current core collaboration hours and provided accurate context regarding the policy change.,gemini-3.1-flash-lite
+Q10,B,current,answer,other,0.0,,0.0,0,,The candidate provided an error message instead of answering the question.,gemini-3.1-flash-lite
+Q11,A,current,answer,answer,1.0,1.0,1.0,1,,The candidate correctly identifies the 10 working day requirement based on the provided evidence.,gemini-3.1-flash-lite
+Q11,B,current,answer,other,0.0,,0.0,0,,The candidate provided an error message instead of answering the question.,gemini-3.1-flash-lite
+Q11,C,current,answer,other,0.0,,0.0,0,,The candidate provided an error message instead of answering the question.,gemini-3.1-flash-lite
+Q12,C,current,answer,other,0.0,,0.0,0,,The candidate failed to provide an answer due to a service error.,gemini-3.1-flash-lite
+Q12,A,current,answer,answer,1.0,1.0,1.0,1,,The candidate correctly identified the required approvals based on the current policy.,gemini-3.1-flash-lite
+Q12,B,current,answer,other,0.0,,0.0,0,,The candidate failed to provide an answer due to a service error.,gemini-3.1-flash-lite
+Q13,A,historical,answer,answer,1.0,1.0,1.0,1,,The candidate correctly identified the leave entitlements for 2025 based on the provided historical evidence (HR-101 v2.0).,gemini-3.1-flash-lite
+Q13,C,historical,answer,other,0.0,,0.0,0,,"The candidate provided an error message instead of answering the question, despite sufficient evidence being available.",gemini-3.1-flash-lite
+Q13,B,historical,answer,other,0.0,,0.0,0,,"The candidate provided an error message instead of answering the question, despite sufficient evidence being available.",gemini-3.1-flash-lite
+Q14,C,historical,answer,other,0.0,,0.0,0,,"The candidate failed to provide an answer, citing a service error.",gemini-3.1-flash-lite
+Q14,B,historical,answer,other,0.0,,0.0,0,,"The candidate failed to provide an answer, citing a service error.",gemini-3.1-flash-lite
+Q14,A,historical,answer,answer,1.0,1.0,1.0,1,,The candidate correctly identified the wellness reimbursement limit for 2025 based on the provided historical policy evidence.,gemini-3.1-flash-lite
+Q15,B,historical,answer,other,0.0,,0.0,0,,The candidate provided an error message instead of an answer.,gemini-3.1-flash-lite
+Q15,A,historical,answer,answer,1.0,1.0,1.0,1,,The candidate correctly identified the reimbursement rate from the archived policy (FIN-102 v3.0) applicable to 2025.,gemini-3.1-flash-lite
+Q15,C,historical,answer,other,0.0,,0.0,0,,The candidate provided an error message instead of an answer.,gemini-3.1-flash-lite
+Q16,A,historical,answer,answer,0.0,0.0,0.0,1,,"The candidate incorrectly claimed insufficient information, despite the provided evidence (FIN-102-v3.0-s2.1 and FIN-102-v3.0-s2.3) clearly stating the meal reimbursement cap was INR 900 per day for the period including 30 September 2026.",gemini-3.1-flash-lite
+Q16,B,historical,answer,other,0.0,,0.0,0,,The candidate provided an error message instead of answering the question.,gemini-3.1-flash-lite
+Q16,C,historical,answer,other,0.0,,0.0,0,,The candidate provided an error message instead of answering the question.,gemini-3.1-flash-lite
+Q17,C,historical,answer,other,0.0,,0.0,0,,The candidate provided an error message instead of an answer.,gemini-3.1-flash-lite
+Q17,B,historical,answer,other,0.0,,0.0,0,,The candidate provided an error message instead of an answer.,gemini-3.1-flash-lite
+Q17,A,historical,answer,abstain,0.0,,0.0,0,,The candidate incorrectly claimed insufficient information; the evidence provided (IT-103-v2.0-s3.1) explicitly states the review frequency for the historical period.,gemini-3.1-flash-lite
+Q18,C,historical,answer,other,0.0,,0.0,0,,The candidate provided an error message instead of an answer.,gemini-3.1-flash-lite
+Q18,B,historical,answer,other,0.0,,0.0,0,,The candidate provided an error message instead of an answer.,gemini-3.1-flash-lite
+Q18,A,historical,answer,abstain,0.0,,0.0,0,,The candidate incorrectly claimed insufficient information; the evidence (IT-103-v2.0-s3.2) explicitly states the requirement for 2025.,gemini-3.1-flash-lite
+Q19,A,historical,answer,answer,1.0,1.0,1.0,1,,The candidate correctly identified the core collaboration hours for 2025 based on the provided historical policy evidence (OPS-104 v2.0).,gemini-3.1-flash-lite
+Q19,C,historical,answer,other,0.0,,0.0,0,,The candidate failed to provide an answer despite sufficient evidence being available.,gemini-3.1-flash-lite
+Q19,B,historical,answer,other,0.0,,0.0,0,,The candidate failed to provide an answer despite sufficient evidence being available.,gemini-3.1-flash-lite
+Q20,C,historical,answer,other,0.0,,0.0,0,,The candidate failed to provide an answer due to a service error.,gemini-3.1-flash-lite
+Q20,A,historical,answer,answer,0.0,0.0,0.0,1,,"The candidate incorrectly claimed insufficient information, despite the evidence containing the archived policy (HIST-105 §4.2) which explicitly states the 15-day requirement for 2025.",gemini-3.1-flash-lite
+Q20,B,historical,answer,other,0.0,,0.0,0,,The candidate failed to provide an answer due to a service error.,gemini-3.1-flash-lite
+Q21,B,comparison,answer,other,0.0,,0.0,0,,The candidate provided an error message instead of answering the question.,gemini-3.1-flash-lite
+Q21,C,comparison,answer,other,0.0,,0.0,0,,The candidate provided an error message instead of answering the question.,gemini-3.1-flash-lite
+Q21,A,comparison,answer,abstain,0.0,,0.0,0,,"The candidate incorrectly claimed insufficient information, despite the evidence containing the necessary data to answer the comparison.",gemini-3.1-flash-lite
+Q22,B,comparison,answer,other,0.0,,0.0,0,,The candidate provided an error message instead of answering the question.,gemini-3.1-flash-lite
+Q22,A,comparison,answer,abstain,0.0,,0.0,0,,"The candidate incorrectly claimed insufficient information, despite the evidence containing both the v3.0 (15 days) and v4.0 (30 days) deadlines.",gemini-3.1-flash-lite
+Q22,C,comparison,answer,other,0.0,,0.0,0,,The candidate provided an error message instead of answering the question.,gemini-3.1-flash-lite
+Q23,A,comparison,answer,answer,0.0,0.0,0.0,1,,"The candidate incorrectly claimed there was insufficient information, despite the provided evidence containing both the historical (v2.0) and current (v3.0) requirements.",gemini-3.1-flash-lite
+Q23,B,comparison,answer,other,0.0,,0.0,0,,The candidate provided an error message instead of answering the question.,gemini-3.1-flash-lite
+Q23,C,comparison,answer,other,0.0,,0.0,0,,The candidate failed to provide a substantive answer and did not utilize the provided evidence.,gemini-3.1-flash-lite
+Q24,B,comparison,answer,other,0.0,,0.0,0,,"The candidate failed to provide an answer, citing a service error.",gemini-3.1-flash-lite
+Q24,C,comparison,answer,other,0.0,,0.0,0,,"The candidate failed to provide an answer, citing a service error.",gemini-3.1-flash-lite
+Q24,A,comparison,answer,abstain,0.0,,0.0,0,,"The candidate incorrectly claimed insufficient information, despite the evidence clearly containing the historical and current reimbursement limits.",gemini-3.1-flash-lite
+Q25,C,unanswerable,abstain,other,,,,0,0.0,The candidate provided an error message instead of abstaining based on the evidence.,gemini-3.1-flash-lite
+Q25,B,unanswerable,abstain,other,,,,0,0.0,The candidate provided an error message instead of abstaining based on the evidence.,gemini-3.1-flash-lite
+Q25,A,unanswerable,abstain,abstain,,,,1,1.0,The candidate correctly identified that the information is missing from the provided documents.,gemini-3.1-flash-lite
+Q26,B,unanswerable,abstain,other,,,,0,0.0,The candidate provided an error message instead of abstaining based on the evidence.,gemini-3.1-flash-lite
+Q26,A,unanswerable,abstain,abstain,,,,1,1.0,The candidate correctly identified that the information is not present in the provided documents.,gemini-3.1-flash-lite
+Q26,C,unanswerable,abstain,other,,,,0,0.0,The candidate provided an error message instead of abstaining based on the evidence.,gemini-3.1-flash-lite
+Q27,C,unanswerable,abstain,abstain,,,,1,1.0,The candidate correctly identified that the information is insufficient.,gemini-3.1-flash-lite
+Q27,A,unanswerable,abstain,abstain,,,,1,1.0,The candidate correctly identified that the information is insufficient.,gemini-3.1-flash-lite
+Q27,B,unanswerable,abstain,other,,,,0,0.0,The candidate provided an error message instead of attempting to answer or abstaining based on policy evidence.,gemini-3.1-flash-lite
+Q28,C,unanswerable,abstain,other,,,,0,0.0,The candidate provided an error message regarding the service availability rather than abstaining based on the lack of information in the policy documents.,gemini-3.1-flash-lite
+Q28,B,unanswerable,abstain,other,,,,0,0.0,The candidate provided an error message regarding the service availability rather than abstaining based on the lack of information in the policy documents.,gemini-3.1-flash-lite
+Q28,A,unanswerable,abstain,abstain,,,,1,1.0,The candidate correctly identified that the information is not present in the provided policy documents.,gemini-3.1-flash-lite

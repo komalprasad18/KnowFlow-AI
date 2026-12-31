@@ -1,0 +1,9 @@
+record_id,policy_id,version,category,source_file,source_document_id,page_start,page_end,valid_from,valid_to,status,source_type,allowed_roles
+HR-101-v3.0,HR-101,3.0,HR,01_Human_Resources_Policy.pdf,HR-101,1,3,2026-10-01,,active,active_policy,employee|hr_officer|finance_officer
+FIN-102-v4.0,FIN-102,4.0,Finance,02_Finance_Policy.pdf,FIN-102,1,3,2026-10-01,,active,active_policy,employee|hr_officer|finance_officer
+IT-103-v3.0,IT-103,3.0,IT,03_IT_and_Information_Security_Policy.pdf,IT-103,1,3,2026-10-01,,active,active_policy,employee|hr_officer|finance_officer
+OPS-104-v3.0,OPS-104,3.0,Operations,04_Company_Operations_Policy.pdf,OPS-104,1,3,2026-10-01,,active,active_policy,employee|hr_officer|finance_officer
+HR-101-v2.0,HR-101,2.0,HR,05_Historical_Policies_Archive.pdf,HIST-105,1,1,2025-01-01,2026-09-30,superseded,archive_summary,employee|hr_officer|finance_officer
+FIN-102-v3.0,FIN-102,3.0,Finance,05_Historical_Policies_Archive.pdf,HIST-105,2,2,2025-01-01,2026-09-30,superseded,archive_summary,employee|hr_officer|finance_officer
+IT-103-v2.0,IT-103,2.0,IT,05_Historical_Policies_Archive.pdf,HIST-105,3,3,2025-01-01,2026-09-30,superseded,archive_summary,employee|hr_officer|finance_officer
+OPS-104-v2.0,OPS-104,2.0,Operations,05_Historical_Policies_Archive.pdf,HIST-105,4,4,2025-01-01,2026-09-30,superseded,archive_summary,employee|hr_officer|finance_officer

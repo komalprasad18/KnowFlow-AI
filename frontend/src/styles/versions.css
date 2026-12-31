@@ -1,0 +1,455 @@
+/* =========================================================
+   POLICY VERSIONS
+========================================================= */
+
+.kf .pv {
+  padding: 32px;
+}
+
+.kf .pv-container {
+  width: min(100%, 1100px);
+  margin: 0 auto;
+}
+
+.kf .pv-page-heading {
+  margin-bottom: 28px;
+}
+
+.kf .pv-page-heading h1 {
+  margin: 0 0 8px;
+  font-size: 30px;
+}
+
+.kf .pv-page-heading p {
+  font-size: 14px;
+}
+
+
+/* =========================================================
+   SECTION HEADINGS
+========================================================= */
+
+.kf .pv-heading {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  margin: 30px 0 14px;
+}
+
+.kf .pv-heading h2 {
+  font-size: 18px;
+  font-weight: 600;
+
+  margin: 0;
+}
+
+.kf .pv-heading svg {
+  color: var(--accent);
+}
+
+.kf .pv-count {
+  margin-left: auto;
+
+  font-size: 12px;
+
+  padding: 4px 12px;
+
+  border-radius: 20px;
+
+  background: #28274b;
+  color: #b5adff;
+}
+
+
+/* =========================================================
+   POLICY AND DATE SELECTORS
+========================================================= */
+
+.kf .pv-field {
+  display: flex;
+  flex-direction: column;
+
+  gap: 8px;
+
+  color: var(--muted);
+
+  font-size: 13px;
+}
+
+.kf .pv-field select,
+.kf .pv-field input {
+  width: 100%;
+
+  padding: 13px 15px;
+
+  border: 1px solid var(--line);
+  border-radius: 10px;
+
+  background: #141d2e;
+
+  color: #e5e7eb;
+
+  font-size: 14px;
+
+  color-scheme: dark;
+
+  cursor: pointer;
+}
+
+.kf .pv-field select:focus,
+.kf .pv-field input:focus {
+  border-color: #9083ff;
+}
+
+.kf .pv-field select {
+  max-width: 420px;
+}
+
+
+/* =========================================================
+   VERSION CARDS
+========================================================= */
+
+.kf .pv-grid {
+  display: grid;
+
+  grid-template-columns:
+    repeat(2, minmax(0, 1fr));
+
+  gap: 16px;
+}
+
+.kf .pv-card {
+  min-width: 0;
+
+  padding: 20px;
+
+  background: #141d2e;
+
+  border: 1px solid var(--line);
+  border-radius: 15px;
+}
+
+.kf .pv-card-header,
+.kf .pv-version-top {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  margin-bottom: 12px;
+}
+
+.kf .pv-card-header svg {
+  color: var(--accent);
+}
+
+.kf .pv-version-top {
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.kf .pv-version-top strong {
+  font-size: 16px;
+}
+
+.kf .pv-card small {
+  margin-top: 9px;
+  line-height: 1.6;
+}
+
+.kf .pv-card small svg {
+  color: #a5b4fc;
+}
+
+
+/* =========================================================
+   STATUS BADGES
+========================================================= */
+
+.kf .pv-status {
+  padding: 5px 12px;
+
+  border-radius: 20px;
+
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.kf .pv-status.Current {
+  background: #123b34;
+  color: #6ee7bf;
+}
+
+.kf .pv-status.Historical {
+  background: #44331c;
+  color: #f6ca86;
+}
+
+.kf .pv-status.Upcoming {
+  background: #20345b;
+  color: #93c5fd;
+}
+
+
+/* =========================================================
+   COMPARISON TABLE
+========================================================= */
+
+.kf .pv-table-container {
+  overflow-x: auto;
+
+  border: 1px solid var(--line);
+  border-radius: 14px;
+
+  background: #141d2e;
+}
+
+.kf .pv-table {
+  width: 100%;
+
+  min-width: 560px;
+
+  border-collapse: collapse;
+
+  font-size: 14px;
+
+  text-align: left;
+}
+
+.kf .pv-table th {
+  padding: 16px 20px;
+
+  background: #1c263a;
+
+  color: #d9def1;
+
+  font-weight: 600;
+
+  white-space: nowrap;
+}
+
+.kf .pv-table td {
+  padding: 16px 20px;
+
+  border-top: 1px solid var(--line);
+
+  line-height: 1.6;
+}
+
+.kf .pv-table tbody tr:hover {
+  background: #1a253b;
+}
+
+.kf .pv-table td:first-child {
+  font-weight: 500;
+}
+
+.kf .pv-previous {
+  color: #f3c58a;
+}
+
+.kf .pv-changed {
+  color: #6ee7bf;
+
+  background: rgba(52, 211, 153, 0.06);
+
+  font-weight: 600;
+}
+
+
+/* =========================================================
+   ORIGINAL EVIDENCE
+========================================================= */
+
+.kf .pv-card details {
+  background: #0e1625;
+
+  border: 1px solid #29364c;
+  border-radius: 10px;
+
+  padding: 12px;
+
+  margin-top: 12px;
+}
+
+.kf .pv-card summary {
+  color: #c8d1e6;
+
+  font-size: 13px;
+  font-weight: 500;
+
+  overflow-wrap: anywhere;
+}
+
+.kf .pv-card summary:hover {
+  color: var(--accent);
+}
+
+.kf .pv-revision-source {
+  background: #141d2e;
+
+  margin-top: 12px;
+
+  border-radius: 12px;
+}
+
+.kf .pv-revision-source summary {
+  color: #b5adff;
+}
+
+.kf .pv-original-text {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+
+  padding: 15px;
+
+  margin-top: 14px;
+
+  border-left: 3px solid #7563ed;
+
+  background: #101827;
+
+  border-radius: 4px 10px 10px 4px;
+
+  color: #d1d9e8;
+
+  font-size: 14px;
+
+  line-height: 1.8;
+}
+
+
+/* =========================================================
+   INFORMATION AND WARNING MESSAGES
+========================================================= */
+
+.kf .pv-information,
+.kf .pv-warning {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+
+  margin-top: 20px;
+
+  padding: 16px;
+
+  border-radius: 12px;
+
+  font-size: 14px;
+}
+
+.kf .pv-information {
+  background: #18284a;
+
+  border: 1px solid #2a4270;
+
+  color: #b5caff;
+}
+
+.kf .pv-warning {
+  background: #352b1b;
+
+  border: 1px solid #594124;
+
+  color: #f6ca86;
+}
+
+
+/* =========================================================
+   LOADING AND ERROR STATES
+========================================================= */
+
+.kf .pv-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  padding: 70px 20px;
+
+  gap: 14px;
+
+  color: var(--muted);
+
+  text-align: center;
+}
+
+.kf .pv-empty svg {
+  color: var(--accent);
+}
+
+.kf .pv-empty button {
+  background: #6451dc;
+  color: white;
+
+  padding: 10px 18px;
+}
+
+
+/* =========================================================
+   SECURITY FOOTER
+========================================================= */
+
+.kf .pv-footer {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+
+  margin: 28px 0 12px;
+
+  color: var(--muted);
+
+  font-size: 12px;
+}
+
+.kf .pv-footer svg {
+  color: #6ee7bf;
+}
+
+
+/* =========================================================
+   RESPONSIVE DESIGN
+========================================================= */
+
+@media (max-width: 900px) {
+
+  .kf .pv-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .kf .pv {
+    padding: 22px;
+  }
+}
+
+@media (max-width: 760px) {
+
+  .kf .pv {
+    padding: 18px;
+  }
+
+  .kf .pv-page-heading h1 {
+    font-size: 25px;
+  }
+
+  .kf .pv-heading h2 {
+    font-size: 16px;
+  }
+
+  .kf .pv-card {
+    padding: 15px;
+  }
+
+  .kf .pv-field select {
+    max-width: 100%;
+  }
+
+  .kf .pv-original-text {
+    font-size: 13px;
+  }
+
+  .kf .pv-table th,
+  .kf .pv-table td {
+    padding: 12px;
+  }
+}

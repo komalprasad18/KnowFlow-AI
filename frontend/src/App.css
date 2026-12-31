@@ -1,0 +1,514 @@
+/* =========================================================
+   GLOBAL STYLES
+========================================================= */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+.kf {
+  --line: #283244;
+  --muted: #a1aec3;
+  --accent: #afa7ff;
+
+  display: flex;
+
+  height: 100vh;
+  height: 100dvh;
+
+  background: #0b101b;
+  color: #eef2fb;
+
+  font: 15px/1.6 "Segoe UI", sans-serif;
+}
+
+.kf button,
+.kf textarea {
+  font: inherit;
+  color: inherit;
+  background: none;
+  border: 0;
+}
+
+.kf button {
+  cursor: pointer;
+  padding: 10px;
+  border-radius: 10px;
+  text-align: left;
+}
+
+.kf button:hover {
+  background: #202c41;
+}
+
+.kf button:disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+
+.kf svg {
+  flex: none;
+}
+
+.kf strong,
+.kf header,
+.kf small,
+.kf button,
+.kf form {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.kf small {
+  font-size: 12px;
+  color: var(--muted);
+  overflow-wrap: anywhere;
+}
+
+
+/* =========================================================
+   SIDEBAR
+========================================================= */
+
+.kf aside {
+  display: flex;
+  flex-direction: column;
+
+  width: 260px;
+
+  background: #111827;
+
+  padding: 24px 16px;
+
+  gap: 20px;
+
+  border-right: 1px solid var(--line);
+}
+
+.kf .brand {
+  font-size: 20px;
+  padding-left: 8px;
+}
+
+.kf strong svg,
+.kf .welcome > svg {
+  color: var(--accent);
+}
+
+.kf .new,
+.kf form button {
+  background: #6451dc;
+  color: white;
+  justify-content: center;
+}
+
+.kf .new:hover,
+.kf form button:hover {
+  background: #7563ed;
+}
+
+.kf nav {
+  flex: 1;
+  overflow: auto;
+}
+
+.kf nav button {
+  width: 100%;
+
+  color: #bcc8dc;
+
+  font-size: 14px;
+
+  margin-bottom: 5px;
+}
+
+.kf nav span {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.kf [aria-current="true"] {
+  background: #282946;
+  color: #d8d4ff;
+}
+
+
+/* =========================================================
+   MAIN CONTENT
+========================================================= */
+
+.kf main {
+  flex: 1;
+  min-width: 0;
+
+  display: flex;
+  flex-direction: column;
+}
+
+
+/* =========================================================
+   HEADER
+========================================================= */
+
+.kf header {
+  padding: 0 24px;
+
+  height: 66px;
+
+  flex: none;
+
+  border-bottom: 1px solid var(--line);
+}
+
+.kf header small {
+  margin-left: auto;
+}
+
+.kf header small::before {
+  content: "";
+
+  width: 7px;
+  height: 7px;
+
+  background: #e9b858;
+
+  border-radius: 50%;
+}
+
+.kf .Connected::before {
+  background: #54d8ac;
+}
+
+.kf .Unavailable::before {
+  background: #fb8585;
+}
+
+.kf .mobile {
+  display: none;
+}
+
+
+/* =========================================================
+   CONVERSATION AREA
+========================================================= */
+
+.kf .feed {
+  overflow: auto;
+
+  flex: 1;
+
+  padding: 24px 18px;
+}
+
+.kf .wrap {
+  width: min(100%, 780px);
+
+  margin: auto;
+}
+
+
+/* =========================================================
+   WELCOME SCREEN
+========================================================= */
+
+.kf .welcome {
+  text-align: center;
+
+  padding: clamp(18px, 8vh, 94px) 0 16px;
+}
+
+.kf h1 {
+  font-size: clamp(26px, 3vw, 38px);
+
+  letter-spacing: -0.04em;
+
+  line-height: 1.2;
+
+  margin: 18px 0 8px;
+}
+
+.kf p {
+  color: var(--muted);
+
+  margin: 0;
+}
+
+
+/* =========================================================
+   SUGGESTED QUESTIONS
+========================================================= */
+
+.kf .grid {
+  display: grid;
+
+  grid-template-columns: 1fr 1fr;
+
+  gap: 12px;
+
+  margin-top: 32px;
+}
+
+.kf .grid button,
+.kf details,
+.kf form {
+  background: #141d2e;
+
+  border: 1px solid var(--line);
+
+  border-radius: 16px;
+}
+
+.kf .grid button {
+  display: block;
+
+  padding: 18px;
+
+  color: #bcc8dc;
+
+  font-size: 14px;
+}
+
+.kf .grid strong {
+  margin-bottom: 8px;
+
+  color: #f1f3ff;
+}
+
+.kf .grid button:hover,
+.kf form:focus-within {
+  border-color: #9083ff;
+}
+
+
+/* =========================================================
+   CHAT MESSAGES
+========================================================= */
+
+.kf article {
+  margin-bottom: 36px;
+
+  scroll-margin-top: 20px;
+
+  overflow-wrap: anywhere;
+}
+
+.kf .copy {
+  white-space: pre-wrap;
+
+  line-height: 1.75;
+}
+
+.kf .question {
+  width: fit-content;
+
+  max-width: 88%;
+
+  margin: 0 0 22px auto;
+
+  padding: 12px 17px;
+
+  background: #27274a;
+
+  border-radius: 18px 18px 4px 18px;
+}
+
+.kf .answer strong {
+  margin-bottom: 10px;
+}
+
+
+/* =========================================================
+   CITATIONS
+========================================================= */
+
+.kf .cite,
+.kf .error button {
+  display: inline;
+
+  background: #292849;
+
+  color: #c5beff;
+
+  font-size: 13px;
+
+  padding: 2px 6px;
+}
+
+.kf details {
+  margin-top: 10px;
+
+  padding: 12px 16px;
+
+  font-size: 14px;
+}
+
+.kf summary {
+  cursor: pointer;
+}
+
+.kf summary svg {
+  vertical-align: middle;
+
+  color: var(--accent);
+}
+
+.kf summary span {
+  display: inline-block;
+
+  margin-left: 8px;
+
+  color: #6ee7bf;
+
+  font-size: 12px;
+}
+
+.kf summary .Historical,
+.kf summary .Upcoming {
+  color: #f6ca86;
+}
+
+.kf details small,
+.kf details .copy {
+  margin-top: 8px;
+}
+
+
+/* =========================================================
+   ERROR AND LOADING STATES
+========================================================= */
+
+.kf .error {
+  color: #ffb8ae;
+}
+
+.kf .error button {
+  margin-left: 10px;
+}
+
+.kf .loading {
+  animation: pulse 1s ease-in-out infinite alternate;
+}
+
+@keyframes pulse {
+  to {
+    opacity: 0.55;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .kf .loading {
+    animation: none;
+  }
+}
+
+
+/* =========================================================
+   QUESTION INPUT
+========================================================= */
+
+.kf footer {
+  padding: 12px 18px max(
+    14px,
+    env(safe-area-inset-bottom)
+  );
+}
+
+.kf form {
+  padding: 10px 12px 10px 17px;
+}
+
+.kf textarea {
+  flex: 1;
+
+  min-width: 0;
+
+  resize: none;
+
+  outline: none;
+
+  padding: 4px 0;
+
+  font-size: 16px;
+}
+
+.kf textarea::placeholder {
+  color: var(--muted);
+}
+
+.kf footer small {
+  justify-content: center;
+
+  text-align: center;
+
+  margin-top: 8px;
+}
+
+
+/* =========================================================
+   RESPONSIVE MOBILE LAYOUT
+========================================================= */
+
+@media (max-width: 760px) {
+
+  .kf .mobile {
+    display: flex;
+  }
+
+  .kf header {
+    padding: 0 10px;
+
+    height: 56px;
+  }
+
+  .kf aside {
+    display: none;
+
+    position: absolute;
+
+    inset: 56px 0 auto;
+
+    width: 100%;
+
+    max-height: 65dvh;
+
+    z-index: 2;
+
+    overflow: auto;
+
+    border-bottom: 1px solid var(--line);
+
+    gap: 12px;
+  }
+
+  .kf aside.open {
+    display: flex;
+  }
+
+  .kf nav {
+    flex: auto;
+  }
+
+  .kf .grid {
+    grid-template-columns: 1fr;
+
+    margin-top: 18px;
+  }
+
+  .kf .grid button {
+    padding: 12px;
+  }
+
+  .kf .welcome {
+    padding-top: 6px;
+  }
+
+  .kf footer {
+    padding-inline: 12px;
+  }
+}

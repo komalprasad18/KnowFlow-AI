@@ -1,0 +1,48 @@
+# Python environment
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Database and model storage
+storage/
+*.db
+*.sqlite
+*.sqlite3
+*.safetensors
+*.pt
+*.pth
+
+# Generated data
+data/processed/
+
+# Frontend
+node_modules/
+dist/
+.vite/
+
+# Backup files
+*.bak
+*_backup.py
+*.zip
+dashboard_backup_*/
+frontend/src-backup-*/
+
+# Logs
+*.log
+logs/
+
+# IDE and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

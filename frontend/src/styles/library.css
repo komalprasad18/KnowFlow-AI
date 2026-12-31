@@ -1,0 +1,472 @@
+/* =========================================================
+   DOCUMENT LIBRARY
+========================================================= */
+
+.kf .library {
+  padding: 32px;
+}
+
+.kf .library-container {
+  width: min(100%, 1100px);
+  margin: 0 auto;
+}
+
+.kf .library-heading {
+  margin-bottom: 28px;
+}
+
+.kf .library-heading h1 {
+  font-size: 30px;
+  margin: 0 0 8px;
+}
+
+.kf .library-heading p {
+  font-size: 14px;
+}
+
+
+/* =========================================================
+   SUMMARY CARDS
+========================================================= */
+
+.kf .library-stats {
+  display: grid;
+
+  grid-template-columns: repeat(
+    3,
+    minmax(0, 1fr)
+  );
+
+  gap: 16px;
+
+  margin-bottom: 28px;
+}
+
+.kf .library-stat {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+
+  padding: 20px;
+
+  background: #141d2e;
+
+  border: 1px solid var(--line);
+  border-radius: 15px;
+}
+
+.kf .library-stat-icon,
+.kf .library-file-icon {
+  width: 46px;
+  height: 46px;
+
+  display: grid;
+  place-items: center;
+
+  flex-shrink: 0;
+
+  border-radius: 12px;
+
+  background: #28274b;
+  color: #b5adff;
+}
+
+.kf .library-stat b {
+  display: block;
+
+  font-size: 27px;
+  line-height: 1.3;
+
+  margin-top: 4px;
+}
+
+
+/* =========================================================
+   SEARCH AND FILTERS
+========================================================= */
+
+.kf .library-filters {
+  display: flex;
+  align-items: center;
+
+  gap: 12px;
+
+  margin-bottom: 16px;
+}
+
+.kf .library-search {
+  display: flex;
+  align-items: center;
+
+  flex: 1;
+  min-width: 0;
+
+  gap: 10px;
+
+  padding: 12px 15px;
+
+  background: #141d2e;
+
+  border: 1px solid var(--line);
+  border-radius: 10px;
+
+  color: var(--muted);
+}
+
+.kf .library-search:focus-within {
+  border-color: #9083ff;
+}
+
+.kf .library-search input {
+  width: 100%;
+  min-width: 0;
+
+  background: transparent;
+
+  border: none;
+  outline: none;
+
+  color: #eef2fb;
+
+  font-size: 14px;
+}
+
+.kf .library-search input::placeholder {
+  color: #a1aec3;
+}
+
+.kf .library-filters select {
+  padding: 12px 14px;
+
+  background: #141d2e;
+
+  color: #dce4f2;
+
+  border: 1px solid var(--line);
+  border-radius: 10px;
+
+  cursor: pointer;
+
+  font-size: 14px;
+}
+
+.kf .library-results {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  min-height: 35px;
+
+  margin-bottom: 12px;
+}
+
+.kf .library-results button {
+  font-size: 13px;
+  color: var(--accent);
+
+  padding: 6px 10px;
+}
+
+
+/* =========================================================
+   DOCUMENT CARDS
+========================================================= */
+
+.kf .library-list {
+  display: flex;
+  flex-direction: column;
+
+  gap: 12px;
+}
+
+.kf .library-document {
+  margin: 0;
+
+  padding: 18px;
+
+  background: #141d2e;
+
+  border: 1px solid var(--line);
+  border-radius: 14px;
+
+  transition: border-color 0.2s ease;
+}
+
+.kf .library-document:hover {
+  border-color: #555580;
+}
+
+.kf .library-document[open] {
+  border-color: #7563ed;
+}
+
+.kf .library-document > summary {
+  list-style: none;
+}
+
+.kf .library-document > summary::-webkit-details-marker {
+  display: none;
+}
+
+.kf .library-document-row {
+  display: flex;
+  align-items: center;
+
+  gap: 16px;
+}
+
+.kf .library-document-info {
+  flex: 1;
+  min-width: 0;
+
+  overflow-wrap: anywhere;
+}
+
+.kf .library-document-info b {
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.kf .library-document-info small {
+  margin-top: 4px;
+}
+
+.kf .library-file-details {
+  padding: 12px 0;
+
+  margin-top: 14px;
+
+  border-top: 1px solid var(--line);
+}
+
+
+/* =========================================================
+   POLICY STATUS BADGES
+========================================================= */
+
+.kf .library-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.kf .library-badge {
+  display: inline-block;
+
+  padding: 5px 11px;
+
+  border-radius: 20px;
+
+  font-size: 12px;
+  font-weight: 500;
+
+  margin: 0;
+}
+
+.kf .library-badge.Current {
+  background: #123b34;
+  color: #6ee7bf;
+}
+
+.kf .library-badge.Historical {
+  background: #44331c;
+  color: #f6ca86;
+}
+
+.kf .library-badge.Upcoming {
+  background: #20345b;
+  color: #93c5fd;
+}
+
+
+/* =========================================================
+   DOCUMENT SECTIONS
+========================================================= */
+
+.kf .library-section {
+  background: #0e1625;
+
+  border: 1px solid #29364c;
+  border-radius: 10px;
+
+  padding: 14px 16px;
+
+  margin-top: 10px;
+}
+
+.kf .library-section summary {
+  color: #c8d1e6;
+
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.kf .library-section summary:hover {
+  color: #b5adff;
+}
+
+.kf .library-section-meta {
+  display: flex;
+  flex-wrap: wrap;
+
+  gap: 18px;
+
+  margin: 10px 0 14px;
+}
+
+.kf .library-content {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+
+  padding: 16px;
+
+  border-left: 3px solid #7563ed;
+  border-radius: 4px 10px 10px 4px;
+
+  background: #141e30;
+
+  color: #d4ddee;
+
+  line-height: 1.85;
+  font-size: 14px;
+}
+
+
+/* =========================================================
+   EMPTY AND ERROR STATES
+========================================================= */
+
+.kf .library-empty {
+  display: flex;
+  flex-direction: column;
+
+  align-items: center;
+  justify-content: center;
+
+  text-align: center;
+
+  padding: 70px 20px;
+
+  gap: 12px;
+
+  color: var(--muted);
+}
+
+.kf .library-empty svg {
+  color: var(--accent);
+}
+
+.kf .library-empty h2 {
+  margin: 0;
+
+  font-size: 20px;
+  color: #eef2fb;
+}
+
+.kf .library-retry {
+  background: #6451dc;
+
+  color: white;
+
+  padding: 10px 20px;
+
+  margin-top: 10px;
+}
+
+
+/* =========================================================
+   SECURITY FOOTER
+========================================================= */
+
+.kf .library-security {
+  display: flex;
+  align-items: center;
+
+  gap: 8px;
+
+  margin: 26px 0 12px;
+
+  color: var(--muted);
+
+  font-size: 12px;
+}
+
+.kf .library-security svg {
+  color: #6ee7bf;
+}
+
+
+/* =========================================================
+   RESPONSIVE DESIGN
+========================================================= */
+
+@media (max-width: 1000px) {
+
+  .kf .library-filters {
+    flex-wrap: wrap;
+  }
+
+  .kf .library-search {
+    flex-basis: 100%;
+  }
+
+  .kf .library-filters select {
+    flex: 1;
+  }
+
+  .kf .library-stat {
+    padding: 14px;
+    gap: 10px;
+  }
+}
+
+@media (max-width: 760px) {
+
+  .kf .library {
+    padding: 18px;
+  }
+
+  .kf .library-heading h1 {
+    font-size: 25px;
+  }
+
+  .kf .library-stats {
+    grid-template-columns: 1fr;
+
+    gap: 10px;
+  }
+
+  .kf .library-stat b {
+    font-size: 22px;
+  }
+
+  .kf .library-document-row {
+    flex-wrap: wrap;
+
+    gap: 12px;
+  }
+
+  .kf .library-document-info {
+    flex-basis: 65%;
+  }
+
+  .kf .library-document-info b {
+    font-size: 14px;
+  }
+
+  .kf .library-badges {
+    width: 100%;
+  }
+
+  .kf .library-section-meta {
+    flex-direction: column;
+
+    gap: 4px;
+  }
+
+  .kf .library-content {
+    padding: 12px;
+
+    font-size: 13px;
+  }
+}

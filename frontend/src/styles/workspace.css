@@ -1,0 +1,76 @@
+
+.kf aside {
+  flex-shrink: 0;
+  min-height: 0;
+  overflow-y: auto;
+}
+
+.kf aside > * {
+  flex-shrink: 0;
+}
+
+.kf aside .sections {
+  flex: none;
+  display: grid;
+  gap: 4px;
+}
+
+.kf .sections a {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  padding: 10px;
+
+  border-radius: 10px;
+
+  font-size: 14px;
+  color: #bcc8dc;
+
+  text-decoration: none;
+}
+
+.kf .sections a:hover {
+  background: #202c41;
+}
+
+.kf .sections a[aria-current="page"] {
+  color: #dedaff;
+  background: #282946;
+}
+
+.kf .sections a:focus-visible {
+  outline: 2px solid var(--accent);
+}
+
+.kf aside .history {
+  flex: 1 0 72px;
+}
+
+.kf main [hidden] {
+  display: none;
+}
+
+.kf main {
+  min-height: 0;
+}
+
+@media (max-width: 760px) {
+
+  .kf aside .history {
+    flex: none;
+  }
+
+  .kf aside.open {
+    max-height: calc(100dvh - 56px);
+  }
+
+  .kf header b {
+    font-size: 14px;
+    line-height: 1.2;
+  }
+
+  .kf header small {
+    flex: none;
+  }
+}

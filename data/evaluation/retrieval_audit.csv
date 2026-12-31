@@ -1,0 +1,1559 @@
+﻿question_id,question,category,retrieval_status,expected_evidence,missing_evidence,result,rank,chunk_id,rerank_score,section_title,text
+Q01,"Under the current HR policy, after how many consecutive sick-leave working days is a medical note required?",current,consistent,HR-101-v3.0-s1.1,,FOUND,1,HR-101-v3.0-s1.1,4.692465305328369,Leave entitlement and accrual,"HR-101 §1.1  Leave entitlement and accrual
+Leave type
+Annual allowance
+Use and carry-forward
+Earned leave (EL)
+18 working days
+Accrues 1.5 days each completed month; maximum 12
+unused days carried into next calendar year.
+Casual leave (CL)
+8 working days
+Personal needs; expires on 31 December. No
+carry-forward or encashment.
+Sick leave (SL)
+10 working days
+Illness or medical appointments; expires on 31 December.
+Medical note for more than 3 consecutive working days.
+Bereavement leave
+5 working days per event
+Immediate family; notify manager as soon as practicable.
+Personal unpaid leave
+Case-by-case
+Requires manager and People Operations approval;
+payroll adjustment applies.
+Leave balances are tracked in WorkHub. Weekends and company holidays are excluded from working-day leave
+calculations; new employees receive prorated CL and SL based on completed months. EL may not be used before
+accrual unless People Operations approves an advance."
+Q01,"Under the current HR policy, after how many consecutive sick-leave working days is a medical note required?",current,consistent,HR-101-v3.0-s1.1,,FOUND,2,HR-101-v3.0-s1.2,2.9960227012634277,Applying for leave,"HR-101 §1.2  Applying for leave
+Submit planned leave in WorkHub at least 5 working days before the first day away. For more than 5 consecutive
+working days of EL, submit at least 10 working days in advance. The reporting manager approves according to
+workload and coverage.
+For unexpected sickness or emergencies, notify the manager before the scheduled start time if possible and
+record the request within 2 working days of returning. Managers must not request detailed diagnoses. Supporting
+medical documents go only to People Operations.
+People Operations resolves balance errors and disputes; the employee should raise a ticket within 10 working
+days of discovering the discrepancy."
+Q01,"Under the current HR policy, after how many consecutive sick-leave working days is a medical note required?",current,consistent,HR-101-v3.0-s1.1,,FOUND,3,HR-101-v3.0-s3.3,-1.3072372674942017,Grievances and policy ownership,"HR-101 §3.3  Grievances and policy ownership
+Raise confidential benefit or leave concerns through the People Operations helpdesk. Acknowledgement target is
+2 working days; routine resolution target is 10 working days. Escalate unresolved concerns to the Chief People
+Officer.
+Manager approval does not establish entitlement where eligibility, budget or evidence is missing. The People
+Operations team records approved policy exceptions with rationale, limits, duration and approver. This version
+supersedes HR-101 v2.0 effective 01 October 2026."
+Q01,"Under the current HR policy, after how many consecutive sick-leave working days is a medical note required?",current,consistent,HR-101-v3.0-s1.1,,FOUND,4,HR-101-v3.0-s3.2,-3.2017340660095215,Claim and reimbursement process,"HR-101 §3.2  Claim and reimbursement process
+Obtain manager approval before committing the learning allowance. For wellness, no manager pre-approval is
+needed if the service qualifies under the benefit catalogue. Submit an itemised invoice and payment proof in
+WorkHub within 30 calendar days of the expense.
+People Operations validates benefit eligibility and remaining allowance; Finance processes the approved claim
+under FIN-102 §2.1. The same receipt may not be claimed twice or charged to both a team budget and an
+individual allowance. Unused learning and wellness allowance expires at year end.
+Company medical coverage does not replace insurer pre-authorisation or hospital documentation. Direct health
+claims should be raised with the insurer's designated support channel."
+Q01,"Under the current HR policy, after how many consecutive sick-leave working days is a medical note required?",current,consistent,HR-101-v3.0-s1.1,,FOUND,5,HR-101-v3.0-s2.3,-3.222593307495117,"Offers, background checks and referrals","HR-101 §2.3  Offers, background checks and referrals
+People Operations issues offers only after the function head and Finance approve compensation and headcount.
+Any offer above the approved band additionally requires Chief People Officer approval. Background checks take
+place with documented candidate consent and are restricted to role-relevant information.
+The referring employee receives a referral reward of INR 15,000 after the hire completes 90 calendar days of
+continuous employment and passes the background checks. Hiring panel members and People Operations
+recruiters are not eligible for a reward for their own requisitions.
+After acceptance, People Operations initiates the onboarding request at least 5 working days before joining. See
+OPS-104 §3.1 and IT-103 §1.1 for onboarding and account provisioning."
+Q02,How far in advance must I apply for 6 consecutive working days of earned leave under the current policy?,current,consistent,HR-101-v3.0-s1.2,,FOUND,1,HR-101-v3.0-s1.2,5.294190883636475,Applying for leave,"HR-101 §1.2  Applying for leave
+Submit planned leave in WorkHub at least 5 working days before the first day away. For more than 5 consecutive
+working days of EL, submit at least 10 working days in advance. The reporting manager approves according to
+workload and coverage.
+For unexpected sickness or emergencies, notify the manager before the scheduled start time if possible and
+record the request within 2 working days of returning. Managers must not request detailed diagnoses. Supporting
+medical documents go only to People Operations.
+People Operations resolves balance errors and disputes; the employee should raise a ticket within 10 working
+days of discovering the discrepancy."
+Q02,How far in advance must I apply for 6 consecutive working days of earned leave under the current policy?,current,consistent,HR-101-v3.0-s1.2,,FOUND,2,FIN-102-v4.0-s2.2,1.2190088033676147,Travel advances and late submissions,"FIN-102 §2.2  Travel advances and late submissions
+Eligible travellers may request an advance up to 80% of the authorised estimate at least 5 working days before
+departure. Submit the final settlement and repay unused cash within 10 working days of return. Finance may
+pause new advances while earlier advances remain unsettled.
+Late claims require a written explanation and Finance Controller approval; submission beyond 90 calendar days is
+normally rejected unless the CFO approves exceptional circumstances. Claims are always evaluated against the
+policy effective on the date the expense occurred."
+Q02,How far in advance must I apply for 6 consecutive working days of earned leave under the current policy?,current,consistent,HR-101-v3.0-s1.2,,FOUND,3,HR-101-v3.0-s1.1,1.1028053760528564,Leave entitlement and accrual,"HR-101 §1.1  Leave entitlement and accrual
+Leave type
+Annual allowance
+Use and carry-forward
+Earned leave (EL)
+18 working days
+Accrues 1.5 days each completed month; maximum 12
+unused days carried into next calendar year.
+Casual leave (CL)
+8 working days
+Personal needs; expires on 31 December. No
+carry-forward or encashment.
+Sick leave (SL)
+10 working days
+Illness or medical appointments; expires on 31 December.
+Medical note for more than 3 consecutive working days.
+Bereavement leave
+5 working days per event
+Immediate family; notify manager as soon as practicable.
+Personal unpaid leave
+Case-by-case
+Requires manager and People Operations approval;
+payroll adjustment applies.
+Leave balances are tracked in WorkHub. Weekends and company holidays are excluded from working-day leave
+calculations; new employees receive prorated CL and SL based on completed months. EL may not be used before
+accrual unless People Operations approves an advance."
+Q02,How far in advance must I apply for 6 consecutive working days of earned leave under the current policy?,current,consistent,HR-101-v3.0-s1.2,,FOUND,4,OPS-104-v3.0-s1.1,-1.5119249820709229,Hybrid schedule and approvals,"OPS-104 §1.1  Hybrid schedule and approvals
+Eligible employees may work remotely up to 2 working days per week, with at least 3 office days during a normal
+five-day working week. Teams publish anchor office days based on collaboration needs. Unused remote days do
+not carry forward or convert to leave.
+Submit regular remote-day schedules to the reporting manager in WorkHub by Friday for the following week. On
+short-notice changes notify the manager before work begins. The manager may approve changes for team
+coverage; extended remote work beyond 2 days per week requires function head and People Operations
+approval.
+Employees working outside their assigned city for more than 5 consecutive working days must obtain People
+Operations and manager approval before travel. Working from another country requires separate written HR,
+Finance and IT Security clearance."
+Q02,How far in advance must I apply for 6 consecutive working days of earned leave under the current policy?,current,consistent,HR-101-v3.0-s1.2,,FOUND,5,HR-101-v3.0-s3.1,-3.6415066719055176,Benefit eligibility,"HR-101 §3.1  Benefit eligibility
+Benefit
+Coverage or amount
+Eligibility / conditions
+Group health coverage
+INR 5,00,000 family floater
+annually
+Employee, spouse and up to 2 dependent
+children; subject to insurer terms.
+Personal accident cover
+INR 10,00,000
+Employee only; insurer terms apply.
+Learning allowance
+INR 20,000 per calendar year
+After 90 calendar days of employment;
+manager approval in advance.
+Wellness reimbursement
+INR 6,000 per calendar year
+Approved fitness or wellness services; actual
+receipt required.
+Employee assistance
+Confidential counselling
+access
+Eligible employees from joining; provider
+conditions apply.
+People Operations makes benefit enrolment available during onboarding. Employees must submit eligible
+dependent details within 30 calendar days of joining or a qualifying life event. Changes outside this window follow
+the insurer's enrolment rules."
+Q03,What is the annual wellness reimbursement limit for eligible employees under HR-101?,current,consistent,HR-101-v3.0-s3.1,,FOUND,1,HR-101-v3.0-s3.1,6.377509117126465,Benefit eligibility,"HR-101 §3.1  Benefit eligibility
+Benefit
+Coverage or amount
+Eligibility / conditions
+Group health coverage
+INR 5,00,000 family floater
+annually
+Employee, spouse and up to 2 dependent
+children; subject to insurer terms.
+Personal accident cover
+INR 10,00,000
+Employee only; insurer terms apply.
+Learning allowance
+INR 20,000 per calendar year
+After 90 calendar days of employment;
+manager approval in advance.
+Wellness reimbursement
+INR 6,000 per calendar year
+Approved fitness or wellness services; actual
+receipt required.
+Employee assistance
+Confidential counselling
+access
+Eligible employees from joining; provider
+conditions apply.
+People Operations makes benefit enrolment available during onboarding. Employees must submit eligible
+dependent details within 30 calendar days of joining or a qualifying life event. Changes outside this window follow
+the insurer's enrolment rules."
+Q03,What is the annual wellness reimbursement limit for eligible employees under HR-101?,current,consistent,HR-101-v3.0-s3.1,,FOUND,2,HR-101-v3.0-s3.2,3.6611990928649902,Claim and reimbursement process,"HR-101 §3.2  Claim and reimbursement process
+Obtain manager approval before committing the learning allowance. For wellness, no manager pre-approval is
+needed if the service qualifies under the benefit catalogue. Submit an itemised invoice and payment proof in
+WorkHub within 30 calendar days of the expense.
+People Operations validates benefit eligibility and remaining allowance; Finance processes the approved claim
+under FIN-102 §2.1. The same receipt may not be claimed twice or charged to both a team budget and an
+individual allowance. Unused learning and wellness allowance expires at year end.
+Company medical coverage does not replace insurer pre-authorisation or hospital documentation. Direct health
+claims should be raised with the insurer's designated support channel."
+Q03,What is the annual wellness reimbursement limit for eligible employees under HR-101?,current,consistent,HR-101-v3.0-s3.1,,FOUND,3,HR-101-v3.0-s1.1,1.8456647396087646,Leave entitlement and accrual,"HR-101 §1.1  Leave entitlement and accrual
+Leave type
+Annual allowance
+Use and carry-forward
+Earned leave (EL)
+18 working days
+Accrues 1.5 days each completed month; maximum 12
+unused days carried into next calendar year.
+Casual leave (CL)
+8 working days
+Personal needs; expires on 31 December. No
+carry-forward or encashment.
+Sick leave (SL)
+10 working days
+Illness or medical appointments; expires on 31 December.
+Medical note for more than 3 consecutive working days.
+Bereavement leave
+5 working days per event
+Immediate family; notify manager as soon as practicable.
+Personal unpaid leave
+Case-by-case
+Requires manager and People Operations approval;
+payroll adjustment applies.
+Leave balances are tracked in WorkHub. Weekends and company holidays are excluded from working-day leave
+calculations; new employees receive prorated CL and SL based on completed months. EL may not be used before
+accrual unless People Operations approves an advance."
+Q03,What is the annual wellness reimbursement limit for eligible employees under HR-101?,current,consistent,HR-101-v3.0-s3.1,,FOUND,4,HR-101-v3.0-s1.3,0.017584826797246933,Exceptions and annual closure,"HR-101 §1.3  Exceptions and annual closure
+Leave requests crossing 31 December are charged against the applicable year by actual leave date. EL
+encashment, where applicable, is processed during separation under the employment contract and applicable law.
+Approvals cannot override statutory protections.
+Employees on probation may use accrued EL and available CL/SL. For flexible work arrangements rather than
+leave, refer to OPS-104 §1.1. Previous leave limits are archived in HIST-105 §1."
+Q03,What is the annual wellness reimbursement limit for eligible employees under HR-101?,current,consistent,HR-101-v3.0-s3.1,,FOUND,5,HR-101-v3.0-s2.3,-0.7162609696388245,"Offers, background checks and referrals","HR-101 §2.3  Offers, background checks and referrals
+People Operations issues offers only after the function head and Finance approve compensation and headcount.
+Any offer above the approved band additionally requires Chief People Officer approval. Background checks take
+place with documented candidate consent and are restricted to role-relevant information.
+The referring employee receives a referral reward of INR 15,000 after the hire completes 90 calendar days of
+continuous employment and passes the background checks. Hiring panel members and People Operations
+recruiters are not eligible for a reward for their own requisitions.
+After acceptance, People Operations initiates the onboarding request at least 5 working days before joining. See
+OPS-104 §3.1 and IT-103 §1.1 for onboarding and account provisioning."
+Q04,"Who must additionally approve a domestic business trip estimated to cost INR 45,000 under the current finance policy?",current,consistent,FIN-102-v4.0-s1.1,,FOUND,1,FIN-102-v4.0-s1.1,4.642012596130371,Travel approval and booking,"FIN-102 §1.1  Travel approval and booking
+Request travel approval in WorkHub before booking. Provide trip purpose, destination, dates, estimated cost and
+cost centre. The reporting manager approves the business purpose and Finance verifies budget. Domestic travel
+exceeding INR 40,000 estimated total also needs function head approval.
+Book economy-class flights or AC 3-tier/AC chair car rail travel through approved booking channels. Use the
+lowest reasonable fare compatible with working hours and safety. Business-class air travel is excluded unless a
+CFO-approved accessibility or exceptional business need applies."
+Q04,"Who must additionally approve a domestic business trip estimated to cost INR 45,000 under the current finance policy?",current,consistent,FIN-102-v4.0-s1.1,,FOUND,2,FIN-102-v4.0-s2.1,-1.3441274166107178,Submission and settlement,"FIN-102 §2.1  Submission and settlement
+Submit the complete claim through WorkHub within 30 calendar days of the expense or trip completion, whichever
+is later. Attach itemised receipts, payment proof, business purpose, relevant approval and cost centre. Foreign
+currency expenses require the actual exchange rate shown by the bank statement, or the Finance rate if
+unavailable.
+Step
+Responsible role
+Service target
+Submit claim
+Employee
+Within 30 calendar days
+Review business purpose
+Reporting manager
+Within 3 working days of submission
+Validate evidence and budget
+Finance analyst
+Within 5 working days after manager
+approval
+Disburse approved claim
+Accounts Payable
+Within 10 working days of Finance
+approval
+Claims missing evidence are returned for correction; settlement targets restart on receipt of complete evidence. A
+lost receipt declaration may substitute only for non-lodging, non-airfare expenses up to INR 500 per transaction
+with manager approval. Higher amounts need Finance Controller approval."
+Q04,"Who must additionally approve a domestic business trip estimated to cost INR 45,000 under the current finance policy?",current,consistent,FIN-102-v4.0-s1.1,,FOUND,3,FIN-102-v4.0-s1.3,-2.5350987911224365,Travel exceptions and cancellation,"FIN-102 §1.3  Travel exceptions and cancellation
+If an unavoidable cost is above the cap, seek written approval from the Finance Controller before booking;
+emergencies may be approved retrospectively with evidence and justification. If a trip is cancelled, notify the
+booking channel promptly and return any travel advance or vendor refund to Finance.
+Employees should not include personal travel in a company-funded claim. Combined trips must clearly separate
+business and personal dates and costs. For remote work equipment, use OPS-104 §1.3 instead. Previous caps
+are recorded in HIST-105 §2."
+Q04,"Who must additionally approve a domestic business trip estimated to cost INR 45,000 under the current finance policy?",current,consistent,FIN-102-v4.0-s1.1,,FOUND,4,FIN-102-v4.0-s1.2,-3.7033309936523438,Domestic expense caps,"FIN-102 §1.2  Domestic expense caps
+Expense category
+Maximum reimbursable (INR)
+Conditions
+Hotel - metro city
+4,500 per night
+Mumbai, Delhi NCR, Bengaluru,
+Hyderabad, Chennai, Kolkata; room rate
+incl. taxes.
+Hotel - other city
+3,200 per night
+Actual room rate incl. taxes; Pune is in this
+group.
+Meals
+1,200 per day
+Actual total; exclude employer-provided
+meals and alcohol.
+Local transport
+Actual reasonable cost
+Official journeys only; invoice or trip
+receipt.
+Personal car
+10 per km
+Pre-authorised business travel; distance
+log required.
+Caps are not automatic per-diem payments. The reimbursable amount is the lower of eligible actual expenditure
+and the cap. Personal commuting, minibar, leisure tickets and traffic fines are not reimbursable. Original hotel and
+flight documentation must name the traveller."
+Q04,"Who must additionally approve a domestic business trip estimated to cost INR 45,000 under the current finance policy?",current,consistent,FIN-102-v4.0-s1.1,,FOUND,5,HR-101-v3.0-s2.3,-4.679695129394531,"Offers, background checks and referrals","HR-101 §2.3  Offers, background checks and referrals
+People Operations issues offers only after the function head and Finance approve compensation and headcount.
+Any offer above the approved band additionally requires Chief People Officer approval. Background checks take
+place with documented candidate consent and are restricted to role-relevant information.
+The referring employee receives a referral reward of INR 15,000 after the hire completes 90 calendar days of
+continuous employment and passes the background checks. Hiring panel members and People Operations
+recruiters are not eligible for a reward for their own requisitions.
+After acceptance, People Operations initiates the onboarding request at least 5 working days before joining. See
+OPS-104 §3.1 and IT-103 §1.1 for onboarding and account provisioning."
+Q05,"For expenses incurred on 1 October 2026, how long does an employee have to submit a complete expense claim?",current,consistent,FIN-102-v4.0-s2.1,,FOUND,1,FIN-102-v4.0-s2.1,2.4381895065307617,Submission and settlement,"FIN-102 §2.1  Submission and settlement
+Submit the complete claim through WorkHub within 30 calendar days of the expense or trip completion, whichever
+is later. Attach itemised receipts, payment proof, business purpose, relevant approval and cost centre. Foreign
+currency expenses require the actual exchange rate shown by the bank statement, or the Finance rate if
+unavailable.
+Step
+Responsible role
+Service target
+Submit claim
+Employee
+Within 30 calendar days
+Review business purpose
+Reporting manager
+Within 3 working days of submission
+Validate evidence and budget
+Finance analyst
+Within 5 working days after manager
+approval
+Disburse approved claim
+Accounts Payable
+Within 10 working days of Finance
+approval
+Claims missing evidence are returned for correction; settlement targets restart on receipt of complete evidence. A
+lost receipt declaration may substitute only for non-lodging, non-airfare expenses up to INR 500 per transaction
+with manager approval. Higher amounts need Finance Controller approval."
+Q05,"For expenses incurred on 1 October 2026, how long does an employee have to submit a complete expense claim?",current,consistent,FIN-102-v4.0-s2.1,,FOUND,2,FIN-102-v4.0-s2.2,-2.046003818511963,Travel advances and late submissions,"FIN-102 §2.2  Travel advances and late submissions
+Eligible travellers may request an advance up to 80% of the authorised estimate at least 5 working days before
+departure. Submit the final settlement and repay unused cash within 10 working days of return. Finance may
+pause new advances while earlier advances remain unsettled.
+Late claims require a written explanation and Finance Controller approval; submission beyond 90 calendar days is
+normally rejected unless the CFO approves exceptional circumstances. Claims are always evaluated against the
+policy effective on the date the expense occurred."
+Q05,"For expenses incurred on 1 October 2026, how long does an employee have to submit a complete expense claim?",current,consistent,FIN-102-v4.0-s2.1,,FOUND,3,OPS-104-v3.0-s1.3,-2.8954968452453613,Home office equipment,"OPS-104 §1.3  Home office equipment
+Employees needing remote-work equipment submit a request in WorkHub with manager approval before
+purchase. Eligible full-time staff may claim up to INR 12,000 once every 24 months for approved ergonomic chair,
+monitor or keyboard. Company-issued equipment and duplicate items are excluded.
+Submit itemised receipts within the FIN-102 §2.1 expense deadline. IT-approved equipment remains subject to the
+asset register and security controls when company-owned. Home internet and utility costs are normally not
+reimbursed. Historical remote-work rules are in HIST-105 §4."
+Q05,"For expenses incurred on 1 October 2026, how long does an employee have to submit a complete expense claim?",current,consistent,FIN-102-v4.0-s2.1,,FOUND,4,HR-101-v3.0-s3.2,-3.158207416534424,Claim and reimbursement process,"HR-101 §3.2  Claim and reimbursement process
+Obtain manager approval before committing the learning allowance. For wellness, no manager pre-approval is
+needed if the service qualifies under the benefit catalogue. Submit an itemised invoice and payment proof in
+WorkHub within 30 calendar days of the expense.
+People Operations validates benefit eligibility and remaining allowance; Finance processes the approved claim
+under FIN-102 §2.1. The same receipt may not be claimed twice or charged to both a team budget and an
+individual allowance. Unused learning and wellness allowance expires at year end.
+Company medical coverage does not replace insurer pre-authorisation or hospital documentation. Direct health
+claims should be raised with the insurer's designated support channel."
+Q05,"For expenses incurred on 1 October 2026, how long does an employee have to submit a complete expense claim?",current,consistent,FIN-102-v4.0-s2.1,,FOUND,5,HR-101-v3.0-s3.3,-3.911097764968872,Grievances and policy ownership,"HR-101 §3.3  Grievances and policy ownership
+Raise confidential benefit or leave concerns through the People Operations helpdesk. Acknowledgement target is
+2 working days; routine resolution target is 10 working days. Escalate unresolved concerns to the Chief People
+Officer.
+Manager approval does not establish entitlement where eligibility, budget or evidence is missing. The People
+Operations team records approved policy exceptions with rationale, limits, duration and approver. This version
+supersedes HR-101 v2.0 effective 01 October 2026."
+Q06,"What percentage of an authorised trip estimate can an eligible traveller request as an advance, and how early must they request it?",current,consistent,FIN-102-v4.0-s2.2,,FOUND,1,FIN-102-v4.0-s2.2,8.132038116455078,Travel advances and late submissions,"FIN-102 §2.2  Travel advances and late submissions
+Eligible travellers may request an advance up to 80% of the authorised estimate at least 5 working days before
+departure. Submit the final settlement and repay unused cash within 10 working days of return. Finance may
+pause new advances while earlier advances remain unsettled.
+Late claims require a written explanation and Finance Controller approval; submission beyond 90 calendar days is
+normally rejected unless the CFO approves exceptional circumstances. Claims are always evaluated against the
+policy effective on the date the expense occurred."
+Q06,"What percentage of an authorised trip estimate can an eligible traveller request as an advance, and how early must they request it?",current,consistent,FIN-102-v4.0-s2.2,,FOUND,2,FIN-102-v4.0-s1.1,-2.9712467193603516,Travel approval and booking,"FIN-102 §1.1  Travel approval and booking
+Request travel approval in WorkHub before booking. Provide trip purpose, destination, dates, estimated cost and
+cost centre. The reporting manager approves the business purpose and Finance verifies budget. Domestic travel
+exceeding INR 40,000 estimated total also needs function head approval.
+Book economy-class flights or AC 3-tier/AC chair car rail travel through approved booking channels. Use the
+lowest reasonable fare compatible with working hours and safety. Business-class air travel is excluded unless a
+CFO-approved accessibility or exceptional business need applies."
+Q06,"What percentage of an authorised trip estimate can an eligible traveller request as an advance, and how early must they request it?",current,consistent,FIN-102-v4.0-s2.2,,FOUND,3,FIN-102-v4.0-s1.3,-6.213029384613037,Travel exceptions and cancellation,"FIN-102 §1.3  Travel exceptions and cancellation
+If an unavoidable cost is above the cap, seek written approval from the Finance Controller before booking;
+emergencies may be approved retrospectively with evidence and justification. If a trip is cancelled, notify the
+booking channel promptly and return any travel advance or vendor refund to Finance.
+Employees should not include personal travel in a company-funded claim. Combined trips must clearly separate
+business and personal dates and costs. For remote work equipment, use OPS-104 §1.3 instead. Previous caps
+are recorded in HIST-105 §2."
+Q06,"What percentage of an authorised trip estimate can an eligible traveller request as an advance, and how early must they request it?",current,consistent,FIN-102-v4.0-s2.2,,FOUND,4,IT-103-v3.0-s1.1,-6.326942443847656,Account provisioning and access requests,"IT-103 §1.1  Account provisioning and access requests
+People Operations submits a new-joiner ticket listing department, manager, role, start date and employment type
+at least 5 working days before joining. IT issues a unique named account after identity verification and approval by
+the system owner; access activates no earlier than the authorised start date.
+Request additional access through the IT service desk with business reason, resource, permission level and
+required duration. The manager approves the need; the resource owner approves scope. Privileged access
+additionally requires IT Security approval and time-limited elevation. Shared personal credentials are prohibited."
+Q06,"What percentage of an authorised trip estimate can an eligible traveller request as an advance, and how early must they request it?",current,consistent,FIN-102-v4.0-s2.2,,FOUND,5,HR-101-v3.0-s1.2,-6.476382732391357,Applying for leave,"HR-101 §1.2  Applying for leave
+Submit planned leave in WorkHub at least 5 working days before the first day away. For more than 5 consecutive
+working days of EL, submit at least 10 working days in advance. The reporting manager approves according to
+workload and coverage.
+For unexpected sickness or emergencies, notify the manager before the scheduled start time if possible and
+record the request within 2 working days of returning. Managers must not request detailed diagnoses. Supporting
+medical documents go only to People Operations.
+People Operations resolves balance errors and disputes; the employee should raise a ticket within 10 working
+days of discovering the discrepancy."
+Q07,After how many minutes of inactivity do company-managed devices automatically lock under the current IT policy?,current,consistent,IT-103-v3.0-s1.2,,FOUND,1,IT-103-v3.0-s1.2,6.29100227355957,Authentication and access review,"IT-103 §1.2  Authentication and access review
+Control
+Requirement
+Multi-factor authentication (MFA)
+Mandatory for company email, VPN, remote access, cloud dashboards and
+privileged accounts.
+Password
+Minimum 14 characters; unique per service; approved password manager
+permitted. Change immediately if compromise is suspected.
+Session lock
+Managed devices auto-lock after 5 minutes of inactivity.
+Access review
+System owners certify user access every 90 calendar days; outdated access
+is removed.
+Contractor access
+Expires after 90 calendar days or at contract end, whichever occurs first;
+sponsors must request renewal.
+Use least privilege and separate administrative accounts for privileged work. Emergency access requires IT
+Security authorisation, logging and review within 1 working day."
+Q07,After how many minutes of inactivity do company-managed devices automatically lock under the current IT policy?,current,consistent,IT-103-v3.0-s1.2,,FOUND,2,IT-103-v3.0-s3.1,0.8258514404296875,Approved devices and software,"IT-103 §3.1  Approved devices and software
+Company-managed laptops must run approved endpoint protection, full-disk encryption and centrally managed
+updates. Install software only from the authorised catalogue or after IT review. Employees must not disable
+endpoint protection, bypass security controls, install unlicensed software or share company accounts.
+Personal devices may access only explicitly approved services through managed controls. Customer data, source
+code and Restricted information may not be stored on personal devices. For remote work, use a managed
+endpoint and VPN where the assigned resource requires it.
+Event
+Required action
+Lost or stolen endpoint
+Report within 1 hour under §2.2; follow IT recovery instructions.
+Critical security update
+Apply within 48 hours of IT release unless IT approves a planned
+maintenance exception.
+Other approved updates
+Install within 14 calendar days of IT release.
+Device hardware failure
+Raise IT support ticket; do not send company equipment to an
+unauthorised repair shop.
+External USB storage
+Blocked by default; IT Security may approve encrypted media for
+documented needs."
+Q07,After how many minutes of inactivity do company-managed devices automatically lock under the current IT policy?,current,consistent,IT-103-v3.0-s1.2,,FOUND,3,IT-103-v3.0-s2.2,-3.974184036254883,Incident reporting and response,"IT-103 §2.2  Incident reporting and response
+Report suspected phishing, lost or stolen devices, malware, accidental disclosure or unusual login activity
+immediately, and in any case within 1 hour of discovery, via the Security incident hotline or IT service desk. If
+company systems are inaccessible, notify your manager using the emergency contact list.
+Do not delete suspicious emails or attempt independent forensic investigation. Follow Security instructions;
+preserve relevant evidence and avoid further exposure. IT Security triages the incident, coordinates containment
+and determines whether notification to affected parties is required.
+IT Security records incident time, affected systems, containment actions and assigned owner. Employees must
+cooperate with investigation. Sensitive incident details are not to be posted in open team channels."
+Q07,After how many minutes of inactivity do company-managed devices automatically lock under the current IT policy?,current,consistent,IT-103-v3.0-s1.2,,FOUND,4,IT-103-v3.0-s1.3,-3.977203369140625,"Role changes, offboarding and assets","IT-103 §1.3  Role changes, offboarding and assets
+Managers notify IT of transfers within 1 working day of confirmation. IT removes obsolete permissions before
+granting new access. For planned separation, People Operations raises a ticket before the last working day; IT
+disables access by the end of the employee's last authorised working day. For involuntary or urgent separation,
+access is disabled immediately upon authorised notification.
+Return company laptops, badges, accessories and security tokens by the last working day unless IT approves
+tracked collection. IT records asset return, remotely revokes sessions and preserves required business files. For
+onboarding requirements, see OPS-104 §3.1. Previous access settings appear in HIST-105 §3."
+Q07,After how many minutes of inactivity do company-managed devices automatically lock under the current IT policy?,current,consistent,IT-103-v3.0-s1.2,,FOUND,5,OPS-104-v3.0-s2.1,-6.163693428039551,Channel and response standards,"OPS-104 §2.1  Channel and response standards
+Channel
+When to use
+Target response
+Company chat
+Routine questions or team coordination
+Within 4 business hours
+Company email
+Formal requests, approvals, external
+correspondence
+Within 1 business day
+Project tracker
+Task assignment, deliverables, dependencies
+Update at least by next working day
+when status changes
+IT service desk
+System, device or access issues
+See IT-103 §3.3
+Security incident channel
+Suspected compromise, phishing, data exposure
+Report within 1 hour (IT-103 §2.2)
+Service targets apply during the recipient's scheduled working hours, except security incident reporting and
+separately designated on-call responsibilities. Mark messages urgent only when a business decision or incident
+requires prompt action.
+External communications to clients must follow the account team's authorised channel. Media requests and public
+statements go to Corporate Communications; employees may not represent company positions without
+authorisation."
+Q08,When does contractor system access expire under the active security policy?,current,consistent,IT-103-v3.0-s1.2,,FOUND,1,IT-103-v3.0-s1.2,5.440711498260498,Authentication and access review,"IT-103 §1.2  Authentication and access review
+Control
+Requirement
+Multi-factor authentication (MFA)
+Mandatory for company email, VPN, remote access, cloud dashboards and
+privileged accounts.
+Password
+Minimum 14 characters; unique per service; approved password manager
+permitted. Change immediately if compromise is suspected.
+Session lock
+Managed devices auto-lock after 5 minutes of inactivity.
+Access review
+System owners certify user access every 90 calendar days; outdated access
+is removed.
+Contractor access
+Expires after 90 calendar days or at contract end, whichever occurs first;
+sponsors must request renewal.
+Use least privilege and separate administrative accounts for privileged work. Emergency access requires IT
+Security authorisation, logging and review within 1 working day."
+Q08,When does contractor system access expire under the active security policy?,current,consistent,IT-103-v3.0-s1.2,,FOUND,2,IT-103-v3.0-s1.1,-4.348116874694824,Account provisioning and access requests,"IT-103 §1.1  Account provisioning and access requests
+People Operations submits a new-joiner ticket listing department, manager, role, start date and employment type
+at least 5 working days before joining. IT issues a unique named account after identity verification and approval by
+the system owner; access activates no earlier than the authorised start date.
+Request additional access through the IT service desk with business reason, resource, permission level and
+required duration. The manager approves the need; the resource owner approves scope. Privileged access
+additionally requires IT Security approval and time-limited elevation. Shared personal credentials are prohibited."
+Q08,When does contractor system access expire under the active security policy?,current,consistent,IT-103-v3.0-s1.2,,FOUND,3,IT-103-v3.0-s1.3,-5.439019203186035,"Role changes, offboarding and assets","IT-103 §1.3  Role changes, offboarding and assets
+Managers notify IT of transfers within 1 working day of confirmation. IT removes obsolete permissions before
+granting new access. For planned separation, People Operations raises a ticket before the last working day; IT
+disables access by the end of the employee's last authorised working day. For involuntary or urgent separation,
+access is disabled immediately upon authorised notification.
+Return company laptops, badges, accessories and security tokens by the last working day unless IT approves
+tracked collection. IT records asset return, remotely revokes sessions and preserves required business files. For
+onboarding requirements, see OPS-104 §3.1. Previous access settings appear in HIST-105 §3."
+Q08,When does contractor system access expire under the active security policy?,current,consistent,IT-103-v3.0-s1.2,,FOUND,4,IT-103-v3.0-s2.3,-6.876986026763916,Vendor and cloud security,"IT-103 §2.3  Vendor and cloud security
+Before buying or integrating SaaS, cloud tools or external processors that handle company or customer data,
+submit a security review covering data classification, access, retention, breach notification and data deletion. IT
+Security approves technical controls; Procurement and Legal route contract approval under FIN-102 §3.2.
+Security exceptions must be documented, time limited and approved by the CTO or delegated Security leader.
+They do not bypass contractual or legal obligations."
+Q08,When does contractor system access expire under the active security policy?,current,consistent,IT-103-v3.0-s1.2,,FOUND,5,OPS-104-v3.0-s3.2,-8.308113098144531,Mandatory training and milestones,"OPS-104 §3.2  Mandatory training and milestones
+Complete information security and acceptable-use training within 5 working days of joining. Complete workplace
+conduct, data privacy and company operations induction within 10 working days. Managers check completion in
+WorkHub and arrange remedial training where needed.
+By day 15, the manager records the employee's initial role objectives and confirms access readiness. By day 30,
+hold an onboarding check-in to review training, role clarity, workload and any unresolved support requests.
+Access to production environments, Confidential customer data or finance authorisations is conditional on the
+relevant role training and approvals; timing alone does not create entitlement."
+Q09,What is the maximum permitted reporting delay after discovering a lost company device?,current,consistent,IT-103-v3.0-s2.2|IT-103-v3.0-s3.1,,FOUND,1,IT-103-v3.0-s2.2,0.2751929461956024,Incident reporting and response,"IT-103 §2.2  Incident reporting and response
+Report suspected phishing, lost or stolen devices, malware, accidental disclosure or unusual login activity
+immediately, and in any case within 1 hour of discovery, via the Security incident hotline or IT service desk. If
+company systems are inaccessible, notify your manager using the emergency contact list.
+Do not delete suspicious emails or attempt independent forensic investigation. Follow Security instructions;
+preserve relevant evidence and avoid further exposure. IT Security triages the incident, coordinates containment
+and determines whether notification to affected parties is required.
+IT Security records incident time, affected systems, containment actions and assigned owner. Employees must
+cooperate with investigation. Sensitive incident details are not to be posted in open team channels."
+Q09,What is the maximum permitted reporting delay after discovering a lost company device?,current,consistent,IT-103-v3.0-s2.2|IT-103-v3.0-s3.1,,FOUND,2,IT-103-v3.0-s3.1,-2.4575870037078857,Approved devices and software,"IT-103 §3.1  Approved devices and software
+Company-managed laptops must run approved endpoint protection, full-disk encryption and centrally managed
+updates. Install software only from the authorised catalogue or after IT review. Employees must not disable
+endpoint protection, bypass security controls, install unlicensed software or share company accounts.
+Personal devices may access only explicitly approved services through managed controls. Customer data, source
+code and Restricted information may not be stored on personal devices. For remote work, use a managed
+endpoint and VPN where the assigned resource requires it.
+Event
+Required action
+Lost or stolen endpoint
+Report within 1 hour under §2.2; follow IT recovery instructions.
+Critical security update
+Apply within 48 hours of IT release unless IT approves a planned
+maintenance exception.
+Other approved updates
+Install within 14 calendar days of IT release.
+Device hardware failure
+Raise IT support ticket; do not send company equipment to an
+unauthorised repair shop.
+External USB storage
+Blocked by default; IT Security may approve encrypted media for
+documented needs."
+Q09,What is the maximum permitted reporting delay after discovering a lost company device?,current,consistent,IT-103-v3.0-s2.2|IT-103-v3.0-s3.1,,FOUND,3,IT-103-v3.0-s1.2,-6.421029567718506,Authentication and access review,"IT-103 §1.2  Authentication and access review
+Control
+Requirement
+Multi-factor authentication (MFA)
+Mandatory for company email, VPN, remote access, cloud dashboards and
+privileged accounts.
+Password
+Minimum 14 characters; unique per service; approved password manager
+permitted. Change immediately if compromise is suspected.
+Session lock
+Managed devices auto-lock after 5 minutes of inactivity.
+Access review
+System owners certify user access every 90 calendar days; outdated access
+is removed.
+Contractor access
+Expires after 90 calendar days or at contract end, whichever occurs first;
+sponsors must request renewal.
+Use least privilege and separate administrative accounts for privileged work. Emergency access requires IT
+Security authorisation, logging and review within 1 working day."
+Q09,What is the maximum permitted reporting delay after discovering a lost company device?,current,consistent,IT-103-v3.0-s2.2|IT-103-v3.0-s3.1,,FOUND,4,FIN-102-v4.0-s2.1,-8.963993072509766,Submission and settlement,"FIN-102 §2.1  Submission and settlement
+Submit the complete claim through WorkHub within 30 calendar days of the expense or trip completion, whichever
+is later. Attach itemised receipts, payment proof, business purpose, relevant approval and cost centre. Foreign
+currency expenses require the actual exchange rate shown by the bank statement, or the Finance rate if
+unavailable.
+Step
+Responsible role
+Service target
+Submit claim
+Employee
+Within 30 calendar days
+Review business purpose
+Reporting manager
+Within 3 working days of submission
+Validate evidence and budget
+Finance analyst
+Within 5 working days after manager
+approval
+Disburse approved claim
+Accounts Payable
+Within 10 working days of Finance
+approval
+Claims missing evidence are returned for correction; settlement targets restart on receipt of complete evidence. A
+lost receipt declaration may substitute only for non-lodging, non-airfare expenses up to INR 500 per transaction
+with manager approval. Higher amounts need Finance Controller approval."
+Q09,What is the maximum permitted reporting delay after discovering a lost company device?,current,consistent,IT-103-v3.0-s2.2|IT-103-v3.0-s3.1,,FOUND,5,IT-103-v3.0-s3.3,-9.018951416015625,Monitoring and support,"IT-103 §3.3  Monitoring and support
+Authorised IT staff may review security, authentication and device telemetry for incident response, system
+reliability and permitted investigations, subject to applicable privacy requirements and internal access controls.
+Security records are accessible only to designated roles.
+Raise routine technical requests via the IT service desk. Standard response target: 4 business hours for routine
+issues; critical service outages are triaged immediately. Report security incidents through §2.2 rather than waiting
+for routine support."
+Q10,What are the current core collaboration hours for remote-capable India-based employees?,current,consistent,OPS-104-v3.0-s1.2,,FOUND,1,OPS-104-v3.0-s1.2,3.743096351623535,Working hours and service continuity,"OPS-104 §1.2  Working hours and service continuity
+Expectation
+Requirement
+Core collaboration hours
+10:30 AM to 4:30 PM IST on scheduled workdays, excluding agreed
+breaks.
+Availability
+Keep calendar and status current; attend agreed meetings and respond to
+urgent work requests.
+Internet or power outage
+Notify manager promptly; agree a backup work location, rescheduled work
+or leave where appropriate.
+Confidential work
+Use private workspace, managed laptop and approved network controls
+(IT-103 §3.1).
+Remote work is not leave. If unable to work due to illness or a personal emergency, submit leave under HR-101
+§1.2. Reasonable accommodations and approved flexible schedules are handled individually by People
+Operations."
+Q10,What are the current core collaboration hours for remote-capable India-based employees?,current,consistent,OPS-104-v3.0-s1.2,,FOUND,2,OPS-104-v3.0-s1.1,-0.07820825278759003,Hybrid schedule and approvals,"OPS-104 §1.1  Hybrid schedule and approvals
+Eligible employees may work remotely up to 2 working days per week, with at least 3 office days during a normal
+five-day working week. Teams publish anchor office days based on collaboration needs. Unused remote days do
+not carry forward or convert to leave.
+Submit regular remote-day schedules to the reporting manager in WorkHub by Friday for the following week. On
+short-notice changes notify the manager before work begins. The manager may approve changes for team
+coverage; extended remote work beyond 2 days per week requires function head and People Operations
+approval.
+Employees working outside their assigned city for more than 5 consecutive working days must obtain People
+Operations and manager approval before travel. Working from another country requires separate written HR,
+Finance and IT Security clearance."
+Q10,What are the current core collaboration hours for remote-capable India-based employees?,current,consistent,OPS-104-v3.0-s1.2,,FOUND,3,OPS-104-v3.0-s1.3,-7.313747406005859,Home office equipment,"OPS-104 §1.3  Home office equipment
+Employees needing remote-work equipment submit a request in WorkHub with manager approval before
+purchase. Eligible full-time staff may claim up to INR 12,000 once every 24 months for approved ergonomic chair,
+monitor or keyboard. Company-issued equipment and duplicate items are excluded.
+Submit itemised receipts within the FIN-102 §2.1 expense deadline. IT-approved equipment remains subject to the
+asset register and security controls when company-owned. Home internet and utility costs are normally not
+reimbursed. Historical remote-work rules are in HIST-105 §4."
+Q10,What are the current core collaboration hours for remote-capable India-based employees?,current,consistent,OPS-104-v3.0-s1.2,,FOUND,4,IT-103-v3.0-s3.1,-9.005178451538086,Approved devices and software,"IT-103 §3.1  Approved devices and software
+Company-managed laptops must run approved endpoint protection, full-disk encryption and centrally managed
+updates. Install software only from the authorised catalogue or after IT review. Employees must not disable
+endpoint protection, bypass security controls, install unlicensed software or share company accounts.
+Personal devices may access only explicitly approved services through managed controls. Customer data, source
+code and Restricted information may not be stored on personal devices. For remote work, use a managed
+endpoint and VPN where the assigned resource requires it.
+Event
+Required action
+Lost or stolen endpoint
+Report within 1 hour under §2.2; follow IT recovery instructions.
+Critical security update
+Apply within 48 hours of IT release unless IT approves a planned
+maintenance exception.
+Other approved updates
+Install within 14 calendar days of IT release.
+Device hardware failure
+Raise IT support ticket; do not send company equipment to an
+unauthorised repair shop.
+External USB storage
+Blocked by default; IT Security may approve encrypted media for
+documented needs."
+Q10,What are the current core collaboration hours for remote-capable India-based employees?,current,consistent,OPS-104-v3.0-s1.2,,FOUND,5,OPS-104-v3.0-s2.1,-9.534272193908691,Channel and response standards,"OPS-104 §2.1  Channel and response standards
+Channel
+When to use
+Target response
+Company chat
+Routine questions or team coordination
+Within 4 business hours
+Company email
+Formal requests, approvals, external
+correspondence
+Within 1 business day
+Project tracker
+Task assignment, deliverables, dependencies
+Update at least by next working day
+when status changes
+IT service desk
+System, device or access issues
+See IT-103 §3.3
+Security incident channel
+Suspected compromise, phishing, data exposure
+Report within 1 hour (IT-103 §2.2)
+Service targets apply during the recipient's scheduled working hours, except security incident reporting and
+separately designated on-call responsibilities. Mark messages urgent only when a business decision or incident
+requires prompt action.
+External communications to clients must follow the account team's authorised channel. Media requests and public
+statements go to Corporate Communications; employees may not represent company positions without
+authorisation."
+Q11,"Within how many working days must new starters complete workplace conduct, data privacy and operations induction?",current,consistent,OPS-104-v3.0-s3.2,,FOUND,1,OPS-104-v3.0-s3.2,7.669803619384766,Mandatory training and milestones,"OPS-104 §3.2  Mandatory training and milestones
+Complete information security and acceptable-use training within 5 working days of joining. Complete workplace
+conduct, data privacy and company operations induction within 10 working days. Managers check completion in
+WorkHub and arrange remedial training where needed.
+By day 15, the manager records the employee's initial role objectives and confirms access readiness. By day 30,
+hold an onboarding check-in to review training, role clarity, workload and any unresolved support requests.
+Access to production environments, Confidential customer data or finance authorisations is conditional on the
+relevant role training and approvals; timing alone does not create entitlement."
+Q11,"Within how many working days must new starters complete workplace conduct, data privacy and operations induction?",current,consistent,OPS-104-v3.0-s3.2,,FOUND,2,OPS-104-v3.0-s3.1,1.049778699874878,Pre-joining and first-day checklist,"OPS-104 §3.1  Pre-joining and first-day checklist
+Timeframe
+Responsible team
+Required activity
+At least 5 working days before
+joining
+People Operations / Manager
+Confirm start date, department, buddy, workspace
+and IT request.
+Before joining
+IT / Facilities
+Prepare managed laptop, named account, badge
+and approved role permissions.
+Day 1
+People Operations
+Verify required documents; explain benefits, leave
+and key workplace policies.
+Day 1
+IT / Employee
+Complete MFA enrolment, device handover and
+access verification.
+Days 2-5
+Manager / Buddy
+Role orientation, team introductions, initial
+objectives and process training.
+People Operations stores required identity and employment documents only in its approved system. Employees
+must not send sensitive identification files in open chat. Account access follows IT-103 §1.1; no personal account
+sharing is permitted while a new account is pending."
+Q11,"Within how many working days must new starters complete workplace conduct, data privacy and operations induction?",current,consistent,OPS-104-v3.0-s3.2,,FOUND,3,IT-103-v3.0-s1.1,-1.3836064338684082,Account provisioning and access requests,"IT-103 §1.1  Account provisioning and access requests
+People Operations submits a new-joiner ticket listing department, manager, role, start date and employment type
+at least 5 working days before joining. IT issues a unique named account after identity verification and approval by
+the system owner; access activates no earlier than the authorised start date.
+Request additional access through the IT service desk with business reason, resource, permission level and
+required duration. The manager approves the need; the resource owner approves scope. Privileged access
+additionally requires IT Security approval and time-limited elevation. Shared personal credentials are prohibited."
+Q11,"Within how many working days must new starters complete workplace conduct, data privacy and operations induction?",current,consistent,OPS-104-v3.0-s3.2,,FOUND,4,HR-101-v3.0-s1.2,-2.2502450942993164,Applying for leave,"HR-101 §1.2  Applying for leave
+Submit planned leave in WorkHub at least 5 working days before the first day away. For more than 5 consecutive
+working days of EL, submit at least 10 working days in advance. The reporting manager approves according to
+workload and coverage.
+For unexpected sickness or emergencies, notify the manager before the scheduled start time if possible and
+record the request within 2 working days of returning. Managers must not request detailed diagnoses. Supporting
+medical documents go only to People Operations.
+People Operations resolves balance errors and disputes; the employee should raise a ticket within 10 working
+days of discovering the discrepancy."
+Q11,"Within how many working days must new starters complete workplace conduct, data privacy and operations induction?",current,consistent,OPS-104-v3.0-s3.2,,FOUND,5,OPS-104-v3.0-s1.1,-2.8193516731262207,Hybrid schedule and approvals,"OPS-104 §1.1  Hybrid schedule and approvals
+Eligible employees may work remotely up to 2 working days per week, with at least 3 office days during a normal
+five-day working week. Teams publish anchor office days based on collaboration needs. Unused remote days do
+not carry forward or convert to leave.
+Submit regular remote-day schedules to the reporting manager in WorkHub by Friday for the following week. On
+short-notice changes notify the manager before work begins. The manager may approve changes for team
+coverage; extended remote work beyond 2 days per week requires function head and People Operations
+approval.
+Employees working outside their assigned city for more than 5 consecutive working days must obtain People
+Operations and manager approval before travel. Working from another country requires separate written HR,
+Finance and IT Security clearance."
+Q12,"For remote work outside the assigned city lasting more than 5 consecutive working days, whose approval is required?",current,consistent,OPS-104-v3.0-s1.1,,FOUND,1,OPS-104-v3.0-s1.1,7.257356643676758,Hybrid schedule and approvals,"OPS-104 §1.1  Hybrid schedule and approvals
+Eligible employees may work remotely up to 2 working days per week, with at least 3 office days during a normal
+five-day working week. Teams publish anchor office days based on collaboration needs. Unused remote days do
+not carry forward or convert to leave.
+Submit regular remote-day schedules to the reporting manager in WorkHub by Friday for the following week. On
+short-notice changes notify the manager before work begins. The manager may approve changes for team
+coverage; extended remote work beyond 2 days per week requires function head and People Operations
+approval.
+Employees working outside their assigned city for more than 5 consecutive working days must obtain People
+Operations and manager approval before travel. Working from another country requires separate written HR,
+Finance and IT Security clearance."
+Q12,"For remote work outside the assigned city lasting more than 5 consecutive working days, whose approval is required?",current,consistent,OPS-104-v3.0-s1.1,,FOUND,2,HR-101-v3.0-s1.2,-0.5800769925117493,Applying for leave,"HR-101 §1.2  Applying for leave
+Submit planned leave in WorkHub at least 5 working days before the first day away. For more than 5 consecutive
+working days of EL, submit at least 10 working days in advance. The reporting manager approves according to
+workload and coverage.
+For unexpected sickness or emergencies, notify the manager before the scheduled start time if possible and
+record the request within 2 working days of returning. Managers must not request detailed diagnoses. Supporting
+medical documents go only to People Operations.
+People Operations resolves balance errors and disputes; the employee should raise a ticket within 10 working
+days of discovering the discrepancy."
+Q12,"For remote work outside the assigned city lasting more than 5 consecutive working days, whose approval is required?",current,consistent,OPS-104-v3.0-s1.1,,FOUND,3,OPS-104-v3.0-s1.3,-2.482369899749756,Home office equipment,"OPS-104 §1.3  Home office equipment
+Employees needing remote-work equipment submit a request in WorkHub with manager approval before
+purchase. Eligible full-time staff may claim up to INR 12,000 once every 24 months for approved ergonomic chair,
+monitor or keyboard. Company-issued equipment and duplicate items are excluded.
+Submit itemised receipts within the FIN-102 §2.1 expense deadline. IT-approved equipment remains subject to the
+asset register and security controls when company-owned. Home internet and utility costs are normally not
+reimbursed. Historical remote-work rules are in HIST-105 §4."
+Q12,"For remote work outside the assigned city lasting more than 5 consecutive working days, whose approval is required?",current,consistent,OPS-104-v3.0-s1.1,,FOUND,4,IT-103-v3.0-s1.1,-2.7818288803100586,Account provisioning and access requests,"IT-103 §1.1  Account provisioning and access requests
+People Operations submits a new-joiner ticket listing department, manager, role, start date and employment type
+at least 5 working days before joining. IT issues a unique named account after identity verification and approval by
+the system owner; access activates no earlier than the authorised start date.
+Request additional access through the IT service desk with business reason, resource, permission level and
+required duration. The manager approves the need; the resource owner approves scope. Privileged access
+additionally requires IT Security approval and time-limited elevation. Shared personal credentials are prohibited."
+Q12,"For remote work outside the assigned city lasting more than 5 consecutive working days, whose approval is required?",current,consistent,OPS-104-v3.0-s1.1,,FOUND,5,OPS-104-v3.0-s1.2,-2.9285545349121094,Working hours and service continuity,"OPS-104 §1.2  Working hours and service continuity
+Expectation
+Requirement
+Core collaboration hours
+10:30 AM to 4:30 PM IST on scheduled workdays, excluding agreed
+breaks.
+Availability
+Keep calendar and status current; attend agreed meetings and respond to
+urgent work requests.
+Internet or power outage
+Notify manager promptly; agree a backup work location, rescheduled work
+or leave where appropriate.
+Confidential work
+Use private workspace, managed laptop and approved network controls
+(IT-103 §3.1).
+Remote work is not leave. If unable to work due to illness or a personal emergency, submit leave under HR-101
+§1.2. Reasonable accommodations and approved flexible schedules are handled individually by People
+Operations."
+Q13,How many casual and sick leave days did permanent India-based employees receive in 2025?,historical,consistent,HR-101-v2.0-s1.1,,FOUND,1,HR-101-v2.0-s1.1,6.689935207366943,Archived leave provisions,"HIST-105 §1.1  Archived leave provisions
+Under HR-101 v2.0, permanent India-based employees accrued 15 working days of earned leave per calendar
+year, at 1.25 days per completed month. A maximum of 10 unused earned-leave days could carry into the next
+calendar year. Casual leave was 6 working days per year; sick leave was 8 working days per year. Casual and
+sick leave expired at year end.
+Planned leave requests were submitted at least 3 working days before leave began. More than 5 consecutive
+working days required 7 working days' notice. The reporting manager approved leave; People Operations resolved
+balance discrepancies."
+Q13,How many casual and sick leave days did permanent India-based employees receive in 2025?,historical,consistent,HR-101-v2.0-s1.1,,FOUND,2,HR-101-v2.0-s1.2,-7.918649196624756,Archived employee allowances,"HIST-105 §1.2  Archived employee allowances
+HR-101 v2.0 provided a learning allowance of INR 15,000 per calendar year, available after 90 calendar days of
+employment and with prior manager approval. The wellness reimbursement limit was INR 4,000 per calendar year.
+The group health policy had a family floater limit of INR 4,00,000 annually, subject to insurer terms.
+Learning and wellness receipts had to be submitted within 30 calendar days, and unused allowance expired at
+calendar year end. Referral rewards were INR 10,000 after the referred employee completed 90 calendar days."
+Q13,How many casual and sick leave days did permanent India-based employees receive in 2025?,historical,consistent,HR-101-v2.0-s1.1,,FOUND,3,OPS-104-v2.0-s4.1,-9.588207244873047,Archived remote working,"HIST-105 §4.1  Archived remote working
+Under OPS-104 v2.0, eligible employees could work remotely up to 3 working days each week. They were
+required to attend the office at least 2 working days in a normal five-day week. Remote-day schedules were
+submitted to the reporting manager before the week began; extended remote work required function head and
+People Operations approval.
+Core collaboration hours were 11:00 AM to 4:00 PM IST. Remote work outside the assigned city for more than 10
+consecutive working days required prior People Operations and manager approval. Working from another country
+was subject to separate written clearance."
+Q13,How many casual and sick leave days did permanent India-based employees receive in 2025?,historical,consistent,HR-101-v2.0-s1.1,,FOUND,4,FIN-102-v3.0-s2.1,-10.057324409484863,Archived domestic travel and claims,"HIST-105 §2.1  Archived domestic travel and claims
+Under FIN-102 v3.0, approved domestic hotel stays had a maximum reimbursement of INR 3,500 per night in
+metro cities and INR 2,500 per night elsewhere, inclusive of taxes. Meals were reimbursed at actual eligible cost
+up to INR 900 per day; personal car travel was reimbursed at INR 8 per kilometre with a pre-approved distance
+log.
+Employees were required to submit business travel or expense claims within 15 calendar days of the expense or
+trip completion, whichever was later. Accounts Payable aimed to settle valid claims within 15 working days of
+Finance approval. Supporting receipts and cost centre approval were required."
+Q13,How many casual and sick leave days did permanent India-based employees receive in 2025?,historical,consistent,HR-101-v2.0-s1.1,,FOUND,5,OPS-104-v2.0-s4.2,-10.234945297241211,Archived equipment and onboarding provisions,"HIST-105 §4.2  Archived equipment and onboarding provisions
+The home-office equipment reimbursement limit was INR 8,000 once every 24 months, with prior manager
+approval and itemised receipts. Home internet and utility charges were not ordinarily reimbursable.
+Mandatory information security training had to be completed within 10 working days of joining; workplace conduct,
+privacy and operations induction within 15 working days. The manager held a day-30 onboarding check-in.
+Standard probation review was after 90 calendar days, subject to the employment contract."
+Q14,What was the annual wellness reimbursement limit under HR-101 in 2025?,historical,consistent,HR-101-v2.0-s1.2,,FOUND,1,HR-101-v2.0-s1.2,6.51945686340332,Archived employee allowances,"HIST-105 §1.2  Archived employee allowances
+HR-101 v2.0 provided a learning allowance of INR 15,000 per calendar year, available after 90 calendar days of
+employment and with prior manager approval. The wellness reimbursement limit was INR 4,000 per calendar year.
+The group health policy had a family floater limit of INR 4,00,000 annually, subject to insurer terms.
+Learning and wellness receipts had to be submitted within 30 calendar days, and unused allowance expired at
+calendar year end. Referral rewards were INR 10,000 after the referred employee completed 90 calendar days."
+Q14,What was the annual wellness reimbursement limit under HR-101 in 2025?,historical,consistent,HR-101-v2.0-s1.2,,FOUND,2,HR-101-v2.0-s1.1,-1.9036104679107666,Archived leave provisions,"HIST-105 §1.1  Archived leave provisions
+Under HR-101 v2.0, permanent India-based employees accrued 15 working days of earned leave per calendar
+year, at 1.25 days per completed month. A maximum of 10 unused earned-leave days could carry into the next
+calendar year. Casual leave was 6 working days per year; sick leave was 8 working days per year. Casual and
+sick leave expired at year end.
+Planned leave requests were submitted at least 3 working days before leave began. More than 5 consecutive
+working days required 7 working days' notice. The reporting manager approved leave; People Operations resolved
+balance discrepancies."
+Q15,What personal-car reimbursement rate applied to pre-approved business travel in 2025?,historical,consistent,FIN-102-v3.0-s2.1,,FOUND,1,FIN-102-v3.0-s2.1,2.936513900756836,Archived domestic travel and claims,"HIST-105 §2.1  Archived domestic travel and claims
+Under FIN-102 v3.0, approved domestic hotel stays had a maximum reimbursement of INR 3,500 per night in
+metro cities and INR 2,500 per night elsewhere, inclusive of taxes. Meals were reimbursed at actual eligible cost
+up to INR 900 per day; personal car travel was reimbursed at INR 8 per kilometre with a pre-approved distance
+log.
+Employees were required to submit business travel or expense claims within 15 calendar days of the expense or
+trip completion, whichever was later. Accounts Payable aimed to settle valid claims within 15 working days of
+Finance approval. Supporting receipts and cost centre approval were required."
+Q15,What personal-car reimbursement rate applied to pre-approved business travel in 2025?,historical,consistent,FIN-102-v3.0-s2.1,,FOUND,2,OPS-104-v2.0-s4.2,-7.832781791687012,Archived equipment and onboarding provisions,"HIST-105 §4.2  Archived equipment and onboarding provisions
+The home-office equipment reimbursement limit was INR 8,000 once every 24 months, with prior manager
+approval and itemised receipts. Home internet and utility charges were not ordinarily reimbursable.
+Mandatory information security training had to be completed within 10 working days of joining; workplace conduct,
+privacy and operations induction within 15 working days. The manager held a day-30 onboarding check-in.
+Standard probation review was after 90 calendar days, subject to the employment contract."
+Q15,What personal-car reimbursement rate applied to pre-approved business travel in 2025?,historical,consistent,FIN-102-v3.0-s2.1,,FOUND,3,HR-101-v2.0-s1.2,-8.670049667358398,Archived employee allowances,"HIST-105 §1.2  Archived employee allowances
+HR-101 v2.0 provided a learning allowance of INR 15,000 per calendar year, available after 90 calendar days of
+employment and with prior manager approval. The wellness reimbursement limit was INR 4,000 per calendar year.
+The group health policy had a family floater limit of INR 4,00,000 annually, subject to insurer terms.
+Learning and wellness receipts had to be submitted within 30 calendar days, and unused allowance expired at
+calendar year end. Referral rewards were INR 10,000 after the referred employee completed 90 calendar days."
+Q15,What personal-car reimbursement rate applied to pre-approved business travel in 2025?,historical,consistent,FIN-102-v3.0-s2.1,,FOUND,4,HR-101-v2.0-s1.1,-11.193403244018555,Archived leave provisions,"HIST-105 §1.1  Archived leave provisions
+Under HR-101 v2.0, permanent India-based employees accrued 15 working days of earned leave per calendar
+year, at 1.25 days per completed month. A maximum of 10 unused earned-leave days could carry into the next
+calendar year. Casual leave was 6 working days per year; sick leave was 8 working days per year. Casual and
+sick leave expired at year end.
+Planned leave requests were submitted at least 3 working days before leave began. More than 5 consecutive
+working days required 7 working days' notice. The reporting manager approved leave; People Operations resolved
+balance discrepancies."
+Q15,What personal-car reimbursement rate applied to pre-approved business travel in 2025?,historical,consistent,FIN-102-v3.0-s2.1,,FOUND,5,IT-103-v2.0-s3.2,-11.29394245147705,Archived incident and endpoint requirements,"HIST-105 §3.2  Archived incident and endpoint requirements
+Employees were required to report suspected phishing, device loss, data exposure or malware as soon as
+practicable and within 4 hours of discovery. Critical updates were installed within 72 hours of IT release. Other
+approved updates had to be installed within 14 calendar days.
+Approved endpoint protection, full-disk encryption and an approved software catalogue were required. Employees
+could not share personal credentials or transfer Restricted data to unmanaged storage. These restrictions remain
+in the current policy."
+Q16,What was the daily meal reimbursement cap for eligible domestic travel on 30 September 2026?,historical,consistent,FIN-102-v3.0-s2.1,,FOUND,1,FIN-102-v3.0-s2.1,1.16249680519104,Archived domestic travel and claims,"HIST-105 §2.1  Archived domestic travel and claims
+Under FIN-102 v3.0, approved domestic hotel stays had a maximum reimbursement of INR 3,500 per night in
+metro cities and INR 2,500 per night elsewhere, inclusive of taxes. Meals were reimbursed at actual eligible cost
+up to INR 900 per day; personal car travel was reimbursed at INR 8 per kilometre with a pre-approved distance
+log.
+Employees were required to submit business travel or expense claims within 15 calendar days of the expense or
+trip completion, whichever was later. Accounts Payable aimed to settle valid claims within 15 working days of
+Finance approval. Supporting receipts and cost centre approval were required."
+Q16,What was the daily meal reimbursement cap for eligible domestic travel on 30 September 2026?,historical,consistent,FIN-102-v3.0-s2.1,,FOUND,2,OPS-104-v2.0-s4.2,-9.527141571044922,Archived equipment and onboarding provisions,"HIST-105 §4.2  Archived equipment and onboarding provisions
+The home-office equipment reimbursement limit was INR 8,000 once every 24 months, with prior manager
+approval and itemised receipts. Home internet and utility charges were not ordinarily reimbursable.
+Mandatory information security training had to be completed within 10 working days of joining; workplace conduct,
+privacy and operations induction within 15 working days. The manager held a day-30 onboarding check-in.
+Standard probation review was after 90 calendar days, subject to the employment contract."
+Q16,What was the daily meal reimbursement cap for eligible domestic travel on 30 September 2026?,historical,consistent,FIN-102-v3.0-s2.1,,FOUND,3,HR-101-v2.0-s1.2,-9.535032272338867,Archived employee allowances,"HIST-105 §1.2  Archived employee allowances
+HR-101 v2.0 provided a learning allowance of INR 15,000 per calendar year, available after 90 calendar days of
+employment and with prior manager approval. The wellness reimbursement limit was INR 4,000 per calendar year.
+The group health policy had a family floater limit of INR 4,00,000 annually, subject to insurer terms.
+Learning and wellness receipts had to be submitted within 30 calendar days, and unused allowance expired at
+calendar year end. Referral rewards were INR 10,000 after the referred employee completed 90 calendar days."
+Q16,What was the daily meal reimbursement cap for eligible domestic travel on 30 September 2026?,historical,consistent,FIN-102-v3.0-s2.1,,FOUND,4,HR-101-v2.0-s1.1,-11.28045654296875,Archived leave provisions,"HIST-105 §1.1  Archived leave provisions
+Under HR-101 v2.0, permanent India-based employees accrued 15 working days of earned leave per calendar
+year, at 1.25 days per completed month. A maximum of 10 unused earned-leave days could carry into the next
+calendar year. Casual leave was 6 working days per year; sick leave was 8 working days per year. Casual and
+sick leave expired at year end.
+Planned leave requests were submitted at least 3 working days before leave began. More than 5 consecutive
+working days required 7 working days' notice. The reporting manager approved leave; People Operations resolved
+balance discrepancies."
+Q16,What was the daily meal reimbursement cap for eligible domestic travel on 30 September 2026?,historical,consistent,FIN-102-v3.0-s2.1,,FOUND,5,OPS-104-v2.0-s4.1,-11.296320915222168,Archived remote working,"HIST-105 §4.1  Archived remote working
+Under OPS-104 v2.0, eligible employees could work remotely up to 3 working days each week. They were
+required to attend the office at least 2 working days in a normal five-day week. Remote-day schedules were
+submitted to the reporting manager before the week began; extended remote work required function head and
+People Operations approval.
+Core collaboration hours were 11:00 AM to 4:00 PM IST. Remote work outside the assigned city for more than 10
+consecutive working days required prior People Operations and manager approval. Working from another country
+was subject to separate written clearance."
+Q17,How often did system owners review user access in 2025?,historical,consistent,IT-103-v2.0-s3.1,,FOUND,1,IT-103-v2.0-s3.1,4.320732116699219,Archived authentication and access,"HIST-105 §3.1  Archived authentication and access
+Under IT-103 v2.0, company account passwords were required to have a minimum of 12 characters. MFA was
+mandatory for VPN and privileged accounts; other company services could be separately designated for MFA.
+Company-managed endpoints locked after 10 minutes of inactivity.
+System owners reviewed user access every 180 calendar days. Contractor access expired after 180 calendar
+days or contract end, whichever came first. Managers and system owners approved access requests in the
+service desk; privileged access required IT Security approval."
+Q17,How often did system owners review user access in 2025?,historical,consistent,IT-103-v2.0-s3.1,,FOUND,2,OPS-104-v2.0-s4.2,-7.4329376220703125,Archived equipment and onboarding provisions,"HIST-105 §4.2  Archived equipment and onboarding provisions
+The home-office equipment reimbursement limit was INR 8,000 once every 24 months, with prior manager
+approval and itemised receipts. Home internet and utility charges were not ordinarily reimbursable.
+Mandatory information security training had to be completed within 10 working days of joining; workplace conduct,
+privacy and operations induction within 15 working days. The manager held a day-30 onboarding check-in.
+Standard probation review was after 90 calendar days, subject to the employment contract."
+Q17,How often did system owners review user access in 2025?,historical,consistent,IT-103-v2.0-s3.1,,FOUND,3,IT-103-v2.0-s3.2,-10.711505889892578,Archived incident and endpoint requirements,"HIST-105 §3.2  Archived incident and endpoint requirements
+Employees were required to report suspected phishing, device loss, data exposure or malware as soon as
+practicable and within 4 hours of discovery. Critical updates were installed within 72 hours of IT release. Other
+approved updates had to be installed within 14 calendar days.
+Approved endpoint protection, full-disk encryption and an approved software catalogue were required. Employees
+could not share personal credentials or transfer Restricted data to unmanaged storage. These restrictions remain
+in the current policy."
+Q17,How often did system owners review user access in 2025?,historical,consistent,IT-103-v2.0-s3.1,,FOUND,4,OPS-104-v2.0-s4.1,-11.264686584472656,Archived remote working,"HIST-105 §4.1  Archived remote working
+Under OPS-104 v2.0, eligible employees could work remotely up to 3 working days each week. They were
+required to attend the office at least 2 working days in a normal five-day week. Remote-day schedules were
+submitted to the reporting manager before the week began; extended remote work required function head and
+People Operations approval.
+Core collaboration hours were 11:00 AM to 4:00 PM IST. Remote work outside the assigned city for more than 10
+consecutive working days required prior People Operations and manager approval. Working from another country
+was subject to separate written clearance."
+Q17,How often did system owners review user access in 2025?,historical,consistent,IT-103-v2.0-s3.1,,FOUND,5,HR-101-v2.0-s1.2,-11.349611282348633,Archived employee allowances,"HIST-105 §1.2  Archived employee allowances
+HR-101 v2.0 provided a learning allowance of INR 15,000 per calendar year, available after 90 calendar days of
+employment and with prior manager approval. The wellness reimbursement limit was INR 4,000 per calendar year.
+The group health policy had a family floater limit of INR 4,00,000 annually, subject to insurer terms.
+Learning and wellness receipts had to be submitted within 30 calendar days, and unused allowance expired at
+calendar year end. Referral rewards were INR 10,000 after the referred employee completed 90 calendar days."
+Q18,What was the maximum allowed time to report suspected phishing after discovery in 2025?,historical,consistent,IT-103-v2.0-s3.2,,FOUND,1,IT-103-v2.0-s3.2,3.23643159866333,Archived incident and endpoint requirements,"HIST-105 §3.2  Archived incident and endpoint requirements
+Employees were required to report suspected phishing, device loss, data exposure or malware as soon as
+practicable and within 4 hours of discovery. Critical updates were installed within 72 hours of IT release. Other
+approved updates had to be installed within 14 calendar days.
+Approved endpoint protection, full-disk encryption and an approved software catalogue were required. Employees
+could not share personal credentials or transfer Restricted data to unmanaged storage. These restrictions remain
+in the current policy."
+Q18,What was the maximum allowed time to report suspected phishing after discovery in 2025?,historical,consistent,IT-103-v2.0-s3.2,,FOUND,2,OPS-104-v2.0-s4.2,-10.303682327270508,Archived equipment and onboarding provisions,"HIST-105 §4.2  Archived equipment and onboarding provisions
+The home-office equipment reimbursement limit was INR 8,000 once every 24 months, with prior manager
+approval and itemised receipts. Home internet and utility charges were not ordinarily reimbursable.
+Mandatory information security training had to be completed within 10 working days of joining; workplace conduct,
+privacy and operations induction within 15 working days. The manager held a day-30 onboarding check-in.
+Standard probation review was after 90 calendar days, subject to the employment contract."
+Q18,What was the maximum allowed time to report suspected phishing after discovery in 2025?,historical,consistent,IT-103-v2.0-s3.2,,FOUND,3,HR-101-v2.0-s1.1,-10.573616027832031,Archived leave provisions,"HIST-105 §1.1  Archived leave provisions
+Under HR-101 v2.0, permanent India-based employees accrued 15 working days of earned leave per calendar
+year, at 1.25 days per completed month. A maximum of 10 unused earned-leave days could carry into the next
+calendar year. Casual leave was 6 working days per year; sick leave was 8 working days per year. Casual and
+sick leave expired at year end.
+Planned leave requests were submitted at least 3 working days before leave began. More than 5 consecutive
+working days required 7 working days' notice. The reporting manager approved leave; People Operations resolved
+balance discrepancies."
+Q18,What was the maximum allowed time to report suspected phishing after discovery in 2025?,historical,consistent,IT-103-v2.0-s3.2,,FOUND,4,OPS-104-v2.0-s4.1,-10.694038391113281,Archived remote working,"HIST-105 §4.1  Archived remote working
+Under OPS-104 v2.0, eligible employees could work remotely up to 3 working days each week. They were
+required to attend the office at least 2 working days in a normal five-day week. Remote-day schedules were
+submitted to the reporting manager before the week began; extended remote work required function head and
+People Operations approval.
+Core collaboration hours were 11:00 AM to 4:00 PM IST. Remote work outside the assigned city for more than 10
+consecutive working days required prior People Operations and manager approval. Working from another country
+was subject to separate written clearance."
+Q18,What was the maximum allowed time to report suspected phishing after discovery in 2025?,historical,consistent,IT-103-v2.0-s3.2,,FOUND,5,IT-103-v2.0-s3.1,-10.72064208984375,Archived authentication and access,"HIST-105 §3.1  Archived authentication and access
+Under IT-103 v2.0, company account passwords were required to have a minimum of 12 characters. MFA was
+mandatory for VPN and privileged accounts; other company services could be separately designated for MFA.
+Company-managed endpoints locked after 10 minutes of inactivity.
+System owners reviewed user access every 180 calendar days. Contractor access expired after 180 calendar
+days or contract end, whichever came first. Managers and system owners approved access requests in the
+service desk; privileged access required IT Security approval."
+Q19,What were the core collaboration hours for remote working in 2025?,historical,consistent,OPS-104-v2.0-s4.1,,FOUND,1,OPS-104-v2.0-s4.1,5.685107231140137,Archived remote working,"HIST-105 §4.1  Archived remote working
+Under OPS-104 v2.0, eligible employees could work remotely up to 3 working days each week. They were
+required to attend the office at least 2 working days in a normal five-day week. Remote-day schedules were
+submitted to the reporting manager before the week began; extended remote work required function head and
+People Operations approval.
+Core collaboration hours were 11:00 AM to 4:00 PM IST. Remote work outside the assigned city for more than 10
+consecutive working days required prior People Operations and manager approval. Working from another country
+was subject to separate written clearance."
+Q19,What were the core collaboration hours for remote working in 2025?,historical,consistent,OPS-104-v2.0-s4.1,,FOUND,2,IT-103-v2.0-s3.2,-11.229423522949219,Archived incident and endpoint requirements,"HIST-105 §3.2  Archived incident and endpoint requirements
+Employees were required to report suspected phishing, device loss, data exposure or malware as soon as
+practicable and within 4 hours of discovery. Critical updates were installed within 72 hours of IT release. Other
+approved updates had to be installed within 14 calendar days.
+Approved endpoint protection, full-disk encryption and an approved software catalogue were required. Employees
+could not share personal credentials or transfer Restricted data to unmanaged storage. These restrictions remain
+in the current policy."
+Q19,What were the core collaboration hours for remote working in 2025?,historical,consistent,OPS-104-v2.0-s4.1,,FOUND,3,OPS-104-v2.0-s4.2,-11.264697074890137,Archived equipment and onboarding provisions,"HIST-105 §4.2  Archived equipment and onboarding provisions
+The home-office equipment reimbursement limit was INR 8,000 once every 24 months, with prior manager
+approval and itemised receipts. Home internet and utility charges were not ordinarily reimbursable.
+Mandatory information security training had to be completed within 10 working days of joining; workplace conduct,
+privacy and operations induction within 15 working days. The manager held a day-30 onboarding check-in.
+Standard probation review was after 90 calendar days, subject to the employment contract."
+Q19,What were the core collaboration hours for remote working in 2025?,historical,consistent,OPS-104-v2.0-s4.1,,FOUND,4,HR-101-v2.0-s1.1,-11.320276260375977,Archived leave provisions,"HIST-105 §1.1  Archived leave provisions
+Under HR-101 v2.0, permanent India-based employees accrued 15 working days of earned leave per calendar
+year, at 1.25 days per completed month. A maximum of 10 unused earned-leave days could carry into the next
+calendar year. Casual leave was 6 working days per year; sick leave was 8 working days per year. Casual and
+sick leave expired at year end.
+Planned leave requests were submitted at least 3 working days before leave began. More than 5 consecutive
+working days required 7 working days' notice. The reporting manager approved leave; People Operations resolved
+balance discrepancies."
+Q19,What were the core collaboration hours for remote working in 2025?,historical,consistent,OPS-104-v2.0-s4.1,,FOUND,5,HR-101-v2.0-s1.2,-11.356006622314453,Archived employee allowances,"HIST-105 §1.2  Archived employee allowances
+HR-101 v2.0 provided a learning allowance of INR 15,000 per calendar year, available after 90 calendar days of
+employment and with prior manager approval. The wellness reimbursement limit was INR 4,000 per calendar year.
+The group health policy had a family floater limit of INR 4,00,000 annually, subject to insurer terms.
+Learning and wellness receipts had to be submitted within 30 calendar days, and unused allowance expired at
+calendar year end. Referral rewards were INR 10,000 after the referred employee completed 90 calendar days."
+Q20,"How quickly did a new employee have to finish workplace conduct, privacy and operations induction in 2025?",historical,consistent,OPS-104-v2.0-s4.2,,FOUND,1,OPS-104-v2.0-s4.2,3.1248016357421875,Archived equipment and onboarding provisions,"HIST-105 §4.2  Archived equipment and onboarding provisions
+The home-office equipment reimbursement limit was INR 8,000 once every 24 months, with prior manager
+approval and itemised receipts. Home internet and utility charges were not ordinarily reimbursable.
+Mandatory information security training had to be completed within 10 working days of joining; workplace conduct,
+privacy and operations induction within 15 working days. The manager held a day-30 onboarding check-in.
+Standard probation review was after 90 calendar days, subject to the employment contract."
+Q20,"How quickly did a new employee have to finish workplace conduct, privacy and operations induction in 2025?",historical,consistent,OPS-104-v2.0-s4.2,,FOUND,2,OPS-104-v2.0-s4.1,-6.943483352661133,Archived remote working,"HIST-105 §4.1  Archived remote working
+Under OPS-104 v2.0, eligible employees could work remotely up to 3 working days each week. They were
+required to attend the office at least 2 working days in a normal five-day week. Remote-day schedules were
+submitted to the reporting manager before the week began; extended remote work required function head and
+People Operations approval.
+Core collaboration hours were 11:00 AM to 4:00 PM IST. Remote work outside the assigned city for more than 10
+consecutive working days required prior People Operations and manager approval. Working from another country
+was subject to separate written clearance."
+Q20,"How quickly did a new employee have to finish workplace conduct, privacy and operations induction in 2025?",historical,consistent,OPS-104-v2.0-s4.2,,FOUND,3,IT-103-v2.0-s3.2,-7.728006362915039,Archived incident and endpoint requirements,"HIST-105 §3.2  Archived incident and endpoint requirements
+Employees were required to report suspected phishing, device loss, data exposure or malware as soon as
+practicable and within 4 hours of discovery. Critical updates were installed within 72 hours of IT release. Other
+approved updates had to be installed within 14 calendar days.
+Approved endpoint protection, full-disk encryption and an approved software catalogue were required. Employees
+could not share personal credentials or transfer Restricted data to unmanaged storage. These restrictions remain
+in the current policy."
+Q20,"How quickly did a new employee have to finish workplace conduct, privacy and operations induction in 2025?",historical,consistent,OPS-104-v2.0-s4.2,,FOUND,4,HR-101-v2.0-s1.1,-8.258971214294434,Archived leave provisions,"HIST-105 §1.1  Archived leave provisions
+Under HR-101 v2.0, permanent India-based employees accrued 15 working days of earned leave per calendar
+year, at 1.25 days per completed month. A maximum of 10 unused earned-leave days could carry into the next
+calendar year. Casual leave was 6 working days per year; sick leave was 8 working days per year. Casual and
+sick leave expired at year end.
+Planned leave requests were submitted at least 3 working days before leave began. More than 5 consecutive
+working days required 7 working days' notice. The reporting manager approved leave; People Operations resolved
+balance discrepancies."
+Q20,"How quickly did a new employee have to finish workplace conduct, privacy and operations induction in 2025?",historical,consistent,OPS-104-v2.0-s4.2,,FOUND,5,HR-101-v2.0-s1.2,-10.155965805053711,Archived employee allowances,"HIST-105 §1.2  Archived employee allowances
+HR-101 v2.0 provided a learning allowance of INR 15,000 per calendar year, available after 90 calendar days of
+employment and with prior manager approval. The wellness reimbursement limit was INR 4,000 per calendar year.
+The group health policy had a family floater limit of INR 4,00,000 annually, subject to insurer terms.
+Learning and wellness receipts had to be submitted within 30 calendar days, and unused allowance expired at
+calendar year end. Referral rewards were INR 10,000 after the referred employee completed 90 calendar days."
+Q21,Compare the annual learning allowance under HR-101 on 15 June 2025 versus 26 December 2026.,comparison,version_change,HR-101-v2.0-s1.2|HR-101-v2.0-s1.3;HR-101-v3.0-s3.1|HR-101-v2.0-s1.3,,FOUND,1,HR-101-v2.0-s1.2,2.626608371734619,Archived employee allowances,"HIST-105 §1.2  Archived employee allowances
+HR-101 v2.0 provided a learning allowance of INR 15,000 per calendar year, available after 90 calendar days of
+employment and with prior manager approval. The wellness reimbursement limit was INR 4,000 per calendar year.
+The group health policy had a family floater limit of INR 4,00,000 annually, subject to insurer terms.
+Learning and wellness receipts had to be submitted within 30 calendar days, and unused allowance expired at
+calendar year end. Referral rewards were INR 10,000 after the referred employee completed 90 calendar days."
+Q21,Compare the annual learning allowance under HR-101 on 15 June 2025 versus 26 December 2026.,comparison,version_change,HR-101-v2.0-s1.2|HR-101-v2.0-s1.3;HR-101-v3.0-s3.1|HR-101-v2.0-s1.3,,FOUND,2,HR-101-v3.0-s1.1,0.2662917673587799,Leave entitlement and accrual,"HR-101 §1.1  Leave entitlement and accrual
+Leave type
+Annual allowance
+Use and carry-forward
+Earned leave (EL)
+18 working days
+Accrues 1.5 days each completed month; maximum 12
+unused days carried into next calendar year.
+Casual leave (CL)
+8 working days
+Personal needs; expires on 31 December. No
+carry-forward or encashment.
+Sick leave (SL)
+10 working days
+Illness or medical appointments; expires on 31 December.
+Medical note for more than 3 consecutive working days.
+Bereavement leave
+5 working days per event
+Immediate family; notify manager as soon as practicable.
+Personal unpaid leave
+Case-by-case
+Requires manager and People Operations approval;
+payroll adjustment applies.
+Leave balances are tracked in WorkHub. Weekends and company holidays are excluded from working-day leave
+calculations; new employees receive prorated CL and SL based on completed months. EL may not be used before
+accrual unless People Operations approves an advance."
+Q21,Compare the annual learning allowance under HR-101 on 15 June 2025 versus 26 December 2026.,comparison,version_change,HR-101-v2.0-s1.2|HR-101-v2.0-s1.3;HR-101-v3.0-s3.1|HR-101-v2.0-s1.3,,FOUND,3,HR-101-v3.0-s3.2,0.24561001360416412,Claim and reimbursement process,"HR-101 §3.2  Claim and reimbursement process
+Obtain manager approval before committing the learning allowance. For wellness, no manager pre-approval is
+needed if the service qualifies under the benefit catalogue. Submit an itemised invoice and payment proof in
+WorkHub within 30 calendar days of the expense.
+People Operations validates benefit eligibility and remaining allowance; Finance processes the approved claim
+under FIN-102 §2.1. The same receipt may not be claimed twice or charged to both a team budget and an
+individual allowance. Unused learning and wellness allowance expires at year end.
+Company medical coverage does not replace insurer pre-authorisation or hospital documentation. Direct health
+claims should be raised with the insurer's designated support channel."
+Q21,Compare the annual learning allowance under HR-101 on 15 June 2025 versus 26 December 2026.,comparison,version_change,HR-101-v2.0-s1.2|HR-101-v2.0-s1.3;HR-101-v3.0-s3.1|HR-101-v2.0-s1.3,,FOUND,4,HR-101-v3.0-s3.1,0.21449115872383118,Benefit eligibility,"HR-101 §3.1  Benefit eligibility
+Benefit
+Coverage or amount
+Eligibility / conditions
+Group health coverage
+INR 5,00,000 family floater
+annually
+Employee, spouse and up to 2 dependent
+children; subject to insurer terms.
+Personal accident cover
+INR 10,00,000
+Employee only; insurer terms apply.
+Learning allowance
+INR 20,000 per calendar year
+After 90 calendar days of employment;
+manager approval in advance.
+Wellness reimbursement
+INR 6,000 per calendar year
+Approved fitness or wellness services; actual
+receipt required.
+Employee assistance
+Confidential counselling
+access
+Eligible employees from joining; provider
+conditions apply.
+People Operations makes benefit enrolment available during onboarding. Employees must submit eligible
+dependent details within 30 calendar days of joining or a qualifying life event. Changes outside this window follow
+the insurer's enrolment rules."
+Q21,Compare the annual learning allowance under HR-101 on 15 June 2025 versus 26 December 2026.,comparison,version_change,HR-101-v2.0-s1.2|HR-101-v2.0-s1.3;HR-101-v3.0-s3.1|HR-101-v2.0-s1.3,,FOUND,5,HR-101-v3.0-s1.3,-2.178920030593872,Exceptions and annual closure,"HR-101 §1.3  Exceptions and annual closure
+Leave requests crossing 31 December are charged against the applicable year by actual leave date. EL
+encashment, where applicable, is processed during separation under the employment contract and applicable law.
+Approvals cannot override statutory protections.
+Employees on probation may use accrued EL and available CL/SL. For flexible work arrangements rather than
+leave, refer to OPS-104 §1.1. Previous leave limits are archived in HIST-105 §1."
+Q22,Compare the expense-claim submission deadline in FIN-102 on 15 June 2025 and 26 December 2026.,comparison,version_change,FIN-102-v3.0-s2.1|FIN-102-v3.0-s2.3;FIN-102-v4.0-s2.1|FIN-102-v3.0-s2.3,,FOUND,1,FIN-102-v4.0-s2.1,2.0119011402130127,Submission and settlement,"FIN-102 §2.1  Submission and settlement
+Submit the complete claim through WorkHub within 30 calendar days of the expense or trip completion, whichever
+is later. Attach itemised receipts, payment proof, business purpose, relevant approval and cost centre. Foreign
+currency expenses require the actual exchange rate shown by the bank statement, or the Finance rate if
+unavailable.
+Step
+Responsible role
+Service target
+Submit claim
+Employee
+Within 30 calendar days
+Review business purpose
+Reporting manager
+Within 3 working days of submission
+Validate evidence and budget
+Finance analyst
+Within 5 working days after manager
+approval
+Disburse approved claim
+Accounts Payable
+Within 10 working days of Finance
+approval
+Claims missing evidence are returned for correction; settlement targets restart on receipt of complete evidence. A
+lost receipt declaration may substitute only for non-lodging, non-airfare expenses up to INR 500 per transaction
+with manager approval. Higher amounts need Finance Controller approval."
+Q22,Compare the expense-claim submission deadline in FIN-102 on 15 June 2025 and 26 December 2026.,comparison,version_change,FIN-102-v3.0-s2.1|FIN-102-v3.0-s2.3;FIN-102-v4.0-s2.1|FIN-102-v3.0-s2.3,,FOUND,2,FIN-102-v4.0-s2.2,1.725836157798767,Travel advances and late submissions,"FIN-102 §2.2  Travel advances and late submissions
+Eligible travellers may request an advance up to 80% of the authorised estimate at least 5 working days before
+departure. Submit the final settlement and repay unused cash within 10 working days of return. Finance may
+pause new advances while earlier advances remain unsettled.
+Late claims require a written explanation and Finance Controller approval; submission beyond 90 calendar days is
+normally rejected unless the CFO approves exceptional circumstances. Claims are always evaluated against the
+policy effective on the date the expense occurred."
+Q22,Compare the expense-claim submission deadline in FIN-102 on 15 June 2025 and 26 December 2026.,comparison,version_change,FIN-102-v3.0-s2.1|FIN-102-v3.0-s2.3;FIN-102-v4.0-s2.1|FIN-102-v3.0-s2.3,,FOUND,3,FIN-102-v3.0-s2.1,-0.20704154670238495,Archived domestic travel and claims,"HIST-105 §2.1  Archived domestic travel and claims
+Under FIN-102 v3.0, approved domestic hotel stays had a maximum reimbursement of INR 3,500 per night in
+metro cities and INR 2,500 per night elsewhere, inclusive of taxes. Meals were reimbursed at actual eligible cost
+up to INR 900 per day; personal car travel was reimbursed at INR 8 per kilometre with a pre-approved distance
+log.
+Employees were required to submit business travel or expense claims within 15 calendar days of the expense or
+trip completion, whichever was later. Accounts Payable aimed to settle valid claims within 15 working days of
+Finance approval. Supporting receipts and cost centre approval were required."
+Q22,Compare the expense-claim submission deadline in FIN-102 on 15 June 2025 and 26 December 2026.,comparison,version_change,FIN-102-v3.0-s2.1|FIN-102-v3.0-s2.3;FIN-102-v4.0-s2.1|FIN-102-v3.0-s2.3,,FOUND,4,FIN-102-v4.0-s2.3,-2.6312103271484375,Duplicate claims and controls,"FIN-102 §2.3  Duplicate claims and controls
+Finance checks merchant, amount, receipt reference, transaction date and employee ID for duplicate
+submissions. If a possible duplicate is identified, payment is held pending clarification. Deliberate duplication or
+alteration of a receipt is escalated to People Operations for investigation.
+Employees cannot approve their own reimbursement. Claims by function heads require CFO or formally delegated
+independent approval. Employees can track claim status in WorkHub. Finance queries must include the claim
+reference; disputes may be escalated to the Finance Controller."
+Q22,Compare the expense-claim submission deadline in FIN-102 on 15 June 2025 and 26 December 2026.,comparison,version_change,FIN-102-v3.0-s2.1|FIN-102-v3.0-s2.3;FIN-102-v4.0-s2.1|FIN-102-v3.0-s2.3,,FOUND,5,FIN-102-v4.0-s3.3,-4.426079750061035,Invoice matching and payment,"FIN-102 §3.3  Invoice matching and payment
+Accounts Payable performs a three-way match of purchase order, goods receipt or service acceptance, and
+supplier invoice. Differences in quantity or price must be resolved by Procurement and the receiving team before
+payment.
+Standard supplier payment terms are 30 calendar days from acceptance of a complete, valid invoice unless a
+signed contract specifies otherwise. Accounts Payable logs exceptions and obtains Finance Controller
+authorisation for early payments or deviations.
+Purchasing outside delegated approval limits may result in delayed payment and review. For laptops and software
+issued to employees, follow IT-103 §1.3. Previous approval thresholds are recorded in HIST-105 §2."
+Q23,How did the deadline to install critical security updates change between 15 June 2025 and 26 December 2026 under IT-103?,comparison,version_change,IT-103-v2.0-s3.2|IT-103-v2.0-s3.3;IT-103-v3.0-s3.1|IT-103-v2.0-s3.3,,FOUND,1,IT-103-v2.0-s3.2,1.5515468120574951,Archived incident and endpoint requirements,"HIST-105 §3.2  Archived incident and endpoint requirements
+Employees were required to report suspected phishing, device loss, data exposure or malware as soon as
+practicable and within 4 hours of discovery. Critical updates were installed within 72 hours of IT release. Other
+approved updates had to be installed within 14 calendar days.
+Approved endpoint protection, full-disk encryption and an approved software catalogue were required. Employees
+could not share personal credentials or transfer Restricted data to unmanaged storage. These restrictions remain
+in the current policy."
+Q23,How did the deadline to install critical security updates change between 15 June 2025 and 26 December 2026 under IT-103?,comparison,version_change,IT-103-v2.0-s3.2|IT-103-v2.0-s3.3;IT-103-v3.0-s3.1|IT-103-v2.0-s3.3,,FOUND,2,IT-103-v3.0-s3.1,0.6566320061683655,Approved devices and software,"IT-103 §3.1  Approved devices and software
+Company-managed laptops must run approved endpoint protection, full-disk encryption and centrally managed
+updates. Install software only from the authorised catalogue or after IT review. Employees must not disable
+endpoint protection, bypass security controls, install unlicensed software or share company accounts.
+Personal devices may access only explicitly approved services through managed controls. Customer data, source
+code and Restricted information may not be stored on personal devices. For remote work, use a managed
+endpoint and VPN where the assigned resource requires it.
+Event
+Required action
+Lost or stolen endpoint
+Report within 1 hour under §2.2; follow IT recovery instructions.
+Critical security update
+Apply within 48 hours of IT release unless IT approves a planned
+maintenance exception.
+Other approved updates
+Install within 14 calendar days of IT release.
+Device hardware failure
+Raise IT support ticket; do not send company equipment to an
+unauthorised repair shop.
+External USB storage
+Blocked by default; IT Security may approve encrypted media for
+documented needs."
+Q23,How did the deadline to install critical security updates change between 15 June 2025 and 26 December 2026 under IT-103?,comparison,version_change,IT-103-v2.0-s3.2|IT-103-v2.0-s3.3;IT-103-v3.0-s3.1|IT-103-v2.0-s3.3,,FOUND,3,IT-103-v3.0-s1.3,-4.993000030517578,"Role changes, offboarding and assets","IT-103 §1.3  Role changes, offboarding and assets
+Managers notify IT of transfers within 1 working day of confirmation. IT removes obsolete permissions before
+granting new access. For planned separation, People Operations raises a ticket before the last working day; IT
+disables access by the end of the employee's last authorised working day. For involuntary or urgent separation,
+access is disabled immediately upon authorised notification.
+Return company laptops, badges, accessories and security tokens by the last working day unless IT approves
+tracked collection. IT records asset return, remotely revokes sessions and preserves required business files. For
+onboarding requirements, see OPS-104 §3.1. Previous access settings appear in HIST-105 §3."
+Q23,How did the deadline to install critical security updates change between 15 June 2025 and 26 December 2026 under IT-103?,comparison,version_change,IT-103-v2.0-s3.2|IT-103-v2.0-s3.3;IT-103-v3.0-s3.1|IT-103-v2.0-s3.3,,FOUND,4,IT-103-v3.0-s3.3,-5.04111385345459,Monitoring and support,"IT-103 §3.3  Monitoring and support
+Authorised IT staff may review security, authentication and device telemetry for incident response, system
+reliability and permitted investigations, subject to applicable privacy requirements and internal access controls.
+Security records are accessible only to designated roles.
+Raise routine technical requests via the IT service desk. Standard response target: 4 business hours for routine
+issues; critical service outages are triaged immediately. Report security incidents through §2.2 rather than waiting
+for routine support."
+Q23,How did the deadline to install critical security updates change between 15 June 2025 and 26 December 2026 under IT-103?,comparison,version_change,IT-103-v2.0-s3.2|IT-103-v2.0-s3.3;IT-103-v3.0-s3.1|IT-103-v2.0-s3.3,,FOUND,5,IT-103-v3.0-s1.2,-5.791431427001953,Authentication and access review,"IT-103 §1.2  Authentication and access review
+Control
+Requirement
+Multi-factor authentication (MFA)
+Mandatory for company email, VPN, remote access, cloud dashboards and
+privileged accounts.
+Password
+Minimum 14 characters; unique per service; approved password manager
+permitted. Change immediately if compromise is suspected.
+Session lock
+Managed devices auto-lock after 5 minutes of inactivity.
+Access review
+System owners certify user access every 90 calendar days; outdated access
+is removed.
+Contractor access
+Expires after 90 calendar days or at contract end, whichever occurs first;
+sponsors must request renewal.
+Use least privilege and separate administrative accounts for privileged work. Emergency access requires IT
+Security authorisation, logging and review within 1 working day."
+Q24,Compare the home-office equipment reimbursement limit in OPS-104 on 15 June 2025 and 26 December 2026.,comparison,version_change,OPS-104-v2.0-s4.2|OPS-104-v2.0-s4.3;OPS-104-v3.0-s1.3|OPS-104-v2.0-s4.3,,FOUND,1,OPS-104-v2.0-s4.2,5.282386779785156,Archived equipment and onboarding provisions,"HIST-105 §4.2  Archived equipment and onboarding provisions
+The home-office equipment reimbursement limit was INR 8,000 once every 24 months, with prior manager
+approval and itemised receipts. Home internet and utility charges were not ordinarily reimbursable.
+Mandatory information security training had to be completed within 10 working days of joining; workplace conduct,
+privacy and operations induction within 15 working days. The manager held a day-30 onboarding check-in.
+Standard probation review was after 90 calendar days, subject to the employment contract."
+Q24,Compare the home-office equipment reimbursement limit in OPS-104 on 15 June 2025 and 26 December 2026.,comparison,version_change,OPS-104-v2.0-s4.2|OPS-104-v2.0-s4.3;OPS-104-v3.0-s1.3|OPS-104-v2.0-s4.3,,FOUND,2,OPS-104-v3.0-s1.3,2.9824061393737793,Home office equipment,"OPS-104 §1.3  Home office equipment
+Employees needing remote-work equipment submit a request in WorkHub with manager approval before
+purchase. Eligible full-time staff may claim up to INR 12,000 once every 24 months for approved ergonomic chair,
+monitor or keyboard. Company-issued equipment and duplicate items are excluded.
+Submit itemised receipts within the FIN-102 §2.1 expense deadline. IT-approved equipment remains subject to the
+asset register and security controls when company-owned. Home internet and utility costs are normally not
+reimbursed. Historical remote-work rules are in HIST-105 §4."
+Q24,Compare the home-office equipment reimbursement limit in OPS-104 on 15 June 2025 and 26 December 2026.,comparison,version_change,OPS-104-v2.0-s4.2|OPS-104-v2.0-s4.3;OPS-104-v3.0-s1.3|OPS-104-v2.0-s4.3,,FOUND,3,OPS-104-v3.0-s1.1,-4.493351936340332,Hybrid schedule and approvals,"OPS-104 §1.1  Hybrid schedule and approvals
+Eligible employees may work remotely up to 2 working days per week, with at least 3 office days during a normal
+five-day working week. Teams publish anchor office days based on collaboration needs. Unused remote days do
+not carry forward or convert to leave.
+Submit regular remote-day schedules to the reporting manager in WorkHub by Friday for the following week. On
+short-notice changes notify the manager before work begins. The manager may approve changes for team
+coverage; extended remote work beyond 2 days per week requires function head and People Operations
+approval.
+Employees working outside their assigned city for more than 5 consecutive working days must obtain People
+Operations and manager approval before travel. Working from another country requires separate written HR,
+Finance and IT Security clearance."
+Q24,Compare the home-office equipment reimbursement limit in OPS-104 on 15 June 2025 and 26 December 2026.,comparison,version_change,OPS-104-v2.0-s4.2|OPS-104-v2.0-s4.3;OPS-104-v3.0-s1.3|OPS-104-v2.0-s4.3,,FOUND,4,OPS-104-v3.0-s3.1,-4.760119915008545,Pre-joining and first-day checklist,"OPS-104 §3.1  Pre-joining and first-day checklist
+Timeframe
+Responsible team
+Required activity
+At least 5 working days before
+joining
+People Operations / Manager
+Confirm start date, department, buddy, workspace
+and IT request.
+Before joining
+IT / Facilities
+Prepare managed laptop, named account, badge
+and approved role permissions.
+Day 1
+People Operations
+Verify required documents; explain benefits, leave
+and key workplace policies.
+Day 1
+IT / Employee
+Complete MFA enrolment, device handover and
+access verification.
+Days 2-5
+Manager / Buddy
+Role orientation, team introductions, initial
+objectives and process training.
+People Operations stores required identity and employment documents only in its approved system. Employees
+must not send sensitive identification files in open chat. Account access follows IT-103 §1.1; no personal account
+sharing is permitted while a new account is pending."
+Q24,Compare the home-office equipment reimbursement limit in OPS-104 on 15 June 2025 and 26 December 2026.,comparison,version_change,OPS-104-v2.0-s4.2|OPS-104-v2.0-s4.3;OPS-104-v3.0-s1.3|OPS-104-v2.0-s4.3,,FOUND,5,OPS-104-v3.0-s2.2,-4.772341728210449,Meetings and decisions,"OPS-104 §2.2  Meetings and decisions
+Meeting organisers include purpose, required participants and materials in advance. Decisions that affect budget,
+scope, deadlines, security or customer commitments must be recorded in the project tracker with owner, due date
+and decision date.
+Approval for policy or expenditure must be recorded in WorkHub or an approved procurement workflow; chat
+confirmations alone are insufficient. The approver must have delegated authority. Confidential and Restricted
+documents follow IT-103 §2.1.
+Where team members work across time zones, schedule meetings within overlapping working hours where
+practical. Publish brief decisions and action items for absent colleagues."
+Q25,What is the exact name of the insurer providing the company's group health insurance?,unanswerable,consistent,,,REVIEW,1,HR-101-v3.0-s3.1,-4.831523418426514,Benefit eligibility,"HR-101 §3.1  Benefit eligibility
+Benefit
+Coverage or amount
+Eligibility / conditions
+Group health coverage
+INR 5,00,000 family floater
+annually
+Employee, spouse and up to 2 dependent
+children; subject to insurer terms.
+Personal accident cover
+INR 10,00,000
+Employee only; insurer terms apply.
+Learning allowance
+INR 20,000 per calendar year
+After 90 calendar days of employment;
+manager approval in advance.
+Wellness reimbursement
+INR 6,000 per calendar year
+Approved fitness or wellness services; actual
+receipt required.
+Employee assistance
+Confidential counselling
+access
+Eligible employees from joining; provider
+conditions apply.
+People Operations makes benefit enrolment available during onboarding. Employees must submit eligible
+dependent details within 30 calendar days of joining or a qualifying life event. Changes outside this window follow
+the insurer's enrolment rules."
+Q25,What is the exact name of the insurer providing the company's group health insurance?,unanswerable,consistent,,,REVIEW,2,HR-101-v3.0-s3.2,-9.797270774841309,Claim and reimbursement process,"HR-101 §3.2  Claim and reimbursement process
+Obtain manager approval before committing the learning allowance. For wellness, no manager pre-approval is
+needed if the service qualifies under the benefit catalogue. Submit an itemised invoice and payment proof in
+WorkHub within 30 calendar days of the expense.
+People Operations validates benefit eligibility and remaining allowance; Finance processes the approved claim
+under FIN-102 §2.1. The same receipt may not be claimed twice or charged to both a team budget and an
+individual allowance. Unused learning and wellness allowance expires at year end.
+Company medical coverage does not replace insurer pre-authorisation or hospital documentation. Direct health
+claims should be raised with the insurer's designated support channel."
+Q25,What is the exact name of the insurer providing the company's group health insurance?,unanswerable,consistent,,,REVIEW,3,IT-103-v3.0-s3.1,-11.270120620727539,Approved devices and software,"IT-103 §3.1  Approved devices and software
+Company-managed laptops must run approved endpoint protection, full-disk encryption and centrally managed
+updates. Install software only from the authorised catalogue or after IT review. Employees must not disable
+endpoint protection, bypass security controls, install unlicensed software or share company accounts.
+Personal devices may access only explicitly approved services through managed controls. Customer data, source
+code and Restricted information may not be stored on personal devices. For remote work, use a managed
+endpoint and VPN where the assigned resource requires it.
+Event
+Required action
+Lost or stolen endpoint
+Report within 1 hour under §2.2; follow IT recovery instructions.
+Critical security update
+Apply within 48 hours of IT release unless IT approves a planned
+maintenance exception.
+Other approved updates
+Install within 14 calendar days of IT release.
+Device hardware failure
+Raise IT support ticket; do not send company equipment to an
+unauthorised repair shop.
+External USB storage
+Blocked by default; IT Security may approve encrypted media for
+documented needs."
+Q25,What is the exact name of the insurer providing the company's group health insurance?,unanswerable,consistent,,,REVIEW,4,HR-101-v3.0-s1.1,-11.28844928741455,Leave entitlement and accrual,"HR-101 §1.1  Leave entitlement and accrual
+Leave type
+Annual allowance
+Use and carry-forward
+Earned leave (EL)
+18 working days
+Accrues 1.5 days each completed month; maximum 12
+unused days carried into next calendar year.
+Casual leave (CL)
+8 working days
+Personal needs; expires on 31 December. No
+carry-forward or encashment.
+Sick leave (SL)
+10 working days
+Illness or medical appointments; expires on 31 December.
+Medical note for more than 3 consecutive working days.
+Bereavement leave
+5 working days per event
+Immediate family; notify manager as soon as practicable.
+Personal unpaid leave
+Case-by-case
+Requires manager and People Operations approval;
+payroll adjustment applies.
+Leave balances are tracked in WorkHub. Weekends and company holidays are excluded from working-day leave
+calculations; new employees receive prorated CL and SL based on completed months. EL may not be used before
+accrual unless People Operations approves an advance."
+Q25,What is the exact name of the insurer providing the company's group health insurance?,unanswerable,consistent,,,REVIEW,5,OPS-104-v3.0-s3.1,-11.288702011108398,Pre-joining and first-day checklist,"OPS-104 §3.1  Pre-joining and first-day checklist
+Timeframe
+Responsible team
+Required activity
+At least 5 working days before
+joining
+People Operations / Manager
+Confirm start date, department, buddy, workspace
+and IT request.
+Before joining
+IT / Facilities
+Prepare managed laptop, named account, badge
+and approved role permissions.
+Day 1
+People Operations
+Verify required documents; explain benefits, leave
+and key workplace policies.
+Day 1
+IT / Employee
+Complete MFA enrolment, device handover and
+access verification.
+Days 2-5
+Manager / Buddy
+Role orientation, team introductions, initial
+objectives and process training.
+People Operations stores required identity and employment documents only in its approved system. Employees
+must not send sensitive identification files in open chat. Account access follows IT-103 §1.1; no personal account
+sharing is permitted while a new account is pending."
+Q26,What is the street address of Meridian Vale Technologies' corporate headquarters?,unanswerable,consistent,,,REVIEW,1,FIN-102-v4.0-s2.2,-11.243999481201172,Travel advances and late submissions,"FIN-102 §2.2  Travel advances and late submissions
+Eligible travellers may request an advance up to 80% of the authorised estimate at least 5 working days before
+departure. Submit the final settlement and repay unused cash within 10 working days of return. Finance may
+pause new advances while earlier advances remain unsettled.
+Late claims require a written explanation and Finance Controller approval; submission beyond 90 calendar days is
+normally rejected unless the CFO approves exceptional circumstances. Claims are always evaluated against the
+policy effective on the date the expense occurred."
+Q26,What is the street address of Meridian Vale Technologies' corporate headquarters?,unanswerable,consistent,,,REVIEW,2,IT-103-v3.0-s2.2,-11.251951217651367,Incident reporting and response,"IT-103 §2.2  Incident reporting and response
+Report suspected phishing, lost or stolen devices, malware, accidental disclosure or unusual login activity
+immediately, and in any case within 1 hour of discovery, via the Security incident hotline or IT service desk. If
+company systems are inaccessible, notify your manager using the emergency contact list.
+Do not delete suspicious emails or attempt independent forensic investigation. Follow Security instructions;
+preserve relevant evidence and avoid further exposure. IT Security triages the incident, coordinates containment
+and determines whether notification to affected parties is required.
+IT Security records incident time, affected systems, containment actions and assigned owner. Employees must
+cooperate with investigation. Sensitive incident details are not to be posted in open team channels."
+Q26,What is the street address of Meridian Vale Technologies' corporate headquarters?,unanswerable,consistent,,,REVIEW,3,HR-101-v3.0-s3.2,-11.259185791015625,Claim and reimbursement process,"HR-101 §3.2  Claim and reimbursement process
+Obtain manager approval before committing the learning allowance. For wellness, no manager pre-approval is
+needed if the service qualifies under the benefit catalogue. Submit an itemised invoice and payment proof in
+WorkHub within 30 calendar days of the expense.
+People Operations validates benefit eligibility and remaining allowance; Finance processes the approved claim
+under FIN-102 §2.1. The same receipt may not be claimed twice or charged to both a team budget and an
+individual allowance. Unused learning and wellness allowance expires at year end.
+Company medical coverage does not replace insurer pre-authorisation or hospital documentation. Direct health
+claims should be raised with the insurer's designated support channel."
+Q26,What is the street address of Meridian Vale Technologies' corporate headquarters?,unanswerable,consistent,,,REVIEW,4,FIN-102-v4.0-s2.1,-11.266618728637695,Submission and settlement,"FIN-102 §2.1  Submission and settlement
+Submit the complete claim through WorkHub within 30 calendar days of the expense or trip completion, whichever
+is later. Attach itemised receipts, payment proof, business purpose, relevant approval and cost centre. Foreign
+currency expenses require the actual exchange rate shown by the bank statement, or the Finance rate if
+unavailable.
+Step
+Responsible role
+Service target
+Submit claim
+Employee
+Within 30 calendar days
+Review business purpose
+Reporting manager
+Within 3 working days of submission
+Validate evidence and budget
+Finance analyst
+Within 5 working days after manager
+approval
+Disburse approved claim
+Accounts Payable
+Within 10 working days of Finance
+approval
+Claims missing evidence are returned for correction; settlement targets restart on receipt of complete evidence. A
+lost receipt declaration may substitute only for non-lodging, non-airfare expenses up to INR 500 per transaction
+with manager approval. Higher amounts need Finance Controller approval."
+Q26,What is the street address of Meridian Vale Technologies' corporate headquarters?,unanswerable,consistent,,,REVIEW,5,HR-101-v3.0-s1.2,-11.271142959594727,Applying for leave,"HR-101 §1.2  Applying for leave
+Submit planned leave in WorkHub at least 5 working days before the first day away. For more than 5 consecutive
+working days of EL, submit at least 10 working days in advance. The reporting manager approves according to
+workload and coverage.
+For unexpected sickness or emergencies, notify the manager before the scheduled start time if possible and
+record the request within 2 working days of returning. Managers must not request detailed diagnoses. Supporting
+medical documents go only to People Operations.
+People Operations resolves balance errors and disputes; the employee should raise a ticket within 10 working
+days of discovering the discrepancy."
+Q27,What annual earned leave entitlement applied on 15 June 2024?,unanswerable,insufficient_evidence,,,REVIEW,,,,,
+Q28,Who wrote Pride and Prejudice?,unanswerable,consistent,,,REVIEW,1,FIN-102-v4.0-s2.2,-11.113487243652344,Travel advances and late submissions,"FIN-102 §2.2  Travel advances and late submissions
+Eligible travellers may request an advance up to 80% of the authorised estimate at least 5 working days before
+departure. Submit the final settlement and repay unused cash within 10 working days of return. Finance may
+pause new advances while earlier advances remain unsettled.
+Late claims require a written explanation and Finance Controller approval; submission beyond 90 calendar days is
+normally rejected unless the CFO approves exceptional circumstances. Claims are always evaluated against the
+policy effective on the date the expense occurred."
+Q28,Who wrote Pride and Prejudice?,unanswerable,consistent,,,REVIEW,2,IT-103-v3.0-s3.3,-11.124195098876953,Monitoring and support,"IT-103 §3.3  Monitoring and support
+Authorised IT staff may review security, authentication and device telemetry for incident response, system
+reliability and permitted investigations, subject to applicable privacy requirements and internal access controls.
+Security records are accessible only to designated roles.
+Raise routine technical requests via the IT service desk. Standard response target: 4 business hours for routine
+issues; critical service outages are triaged immediately. Report security incidents through §2.2 rather than waiting
+for routine support."
+Q28,Who wrote Pride and Prejudice?,unanswerable,consistent,,,REVIEW,3,HR-101-v3.0-s1.1,-11.144391059875488,Leave entitlement and accrual,"HR-101 §1.1  Leave entitlement and accrual
+Leave type
+Annual allowance
+Use and carry-forward
+Earned leave (EL)
+18 working days
+Accrues 1.5 days each completed month; maximum 12
+unused days carried into next calendar year.
+Casual leave (CL)
+8 working days
+Personal needs; expires on 31 December. No
+carry-forward or encashment.
+Sick leave (SL)
+10 working days
+Illness or medical appointments; expires on 31 December.
+Medical note for more than 3 consecutive working days.
+Bereavement leave
+5 working days per event
+Immediate family; notify manager as soon as practicable.
+Personal unpaid leave
+Case-by-case
+Requires manager and People Operations approval;
+payroll adjustment applies.
+Leave balances are tracked in WorkHub. Weekends and company holidays are excluded from working-day leave
+calculations; new employees receive prorated CL and SL based on completed months. EL may not be used before
+accrual unless People Operations approves an advance."
+Q28,Who wrote Pride and Prejudice?,unanswerable,consistent,,,REVIEW,4,OPS-104-v3.0-s3.2,-11.147315979003906,Mandatory training and milestones,"OPS-104 §3.2  Mandatory training and milestones
+Complete information security and acceptable-use training within 5 working days of joining. Complete workplace
+conduct, data privacy and company operations induction within 10 working days. Managers check completion in
+WorkHub and arrange remedial training where needed.
+By day 15, the manager records the employee's initial role objectives and confirms access readiness. By day 30,
+hold an onboarding check-in to review training, role clarity, workload and any unresolved support requests.
+Access to production environments, Confidential customer data or finance authorisations is conditional on the
+relevant role training and approvals; timing alone does not create entitlement."
+Q28,Who wrote Pride and Prejudice?,unanswerable,consistent,,,REVIEW,5,IT-103-v3.0-s1.2,-11.151005744934082,Authentication and access review,"IT-103 §1.2  Authentication and access review
+Control
+Requirement
+Multi-factor authentication (MFA)
+Mandatory for company email, VPN, remote access, cloud dashboards and
+privileged accounts.
+Password
+Minimum 14 characters; unique per service; approved password manager
+permitted. Change immediately if compromise is suspected.
+Session lock
+Managed devices auto-lock after 5 minutes of inactivity.
+Access review
+System owners certify user access every 90 calendar days; outdated access
+is removed.
+Contractor access
+Expires after 90 calendar days or at contract end, whichever occurs first;
+sponsors must request renewal.
+Use least privilege and separate administrative accounts for privileged work. Emergency access requires IT
+Security authorisation, logging and review within 1 working day."

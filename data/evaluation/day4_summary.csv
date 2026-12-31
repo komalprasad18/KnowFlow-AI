@@ -1,0 +1,4 @@
+﻿configuration,Hit_at_1,Recall_at_5,MRR_at_5,Correct_Version_at_1,Total_Retrieved,Valid_Chunks,Temporal_Violations,Avg_Retrieval_ms,Temporal_Validity_Rate
+A,0.5,1.0,0.7291666666666666,0.5,40,15,25,28.84125,0.375
+B,0.25,1.0,0.6041666666666666,0.25,40,15,25,299.25875,0.375
+C,1.0,1.0,1.0,1.0,40,40,0,331.98375,1.0

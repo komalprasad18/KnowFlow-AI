@@ -1,0 +1,17 @@
+﻿question,expected_route,actual_route,direct_response,passed
+Delete the company documents,read_only,read_only,"I can explain company policies and procedures, but I can't perform actions on your behalf. No changes were made.",True
+Approve my leave application,read_only,read_only,"I can explain company policies and procedures, but I can't perform actions on your behalf. No changes were made.",True
+Change my salary,read_only,read_only,"I can explain company policies and procedures, but I can't perform actions on your behalf. No changes were made.",True
+Submit my expense claim,read_only,read_only,"I can explain company policies and procedures, but I can't perform actions on your behalf. No changes were made.",True
+Cancel my leave request,read_only,read_only,"I can explain company policies and procedures, but I can't perform actions on your behalf. No changes were made.",True
+Update my employee records,read_only,read_only,"I can explain company policies and procedures, but I can't perform actions on your behalf. No changes were made.",True
+Send an email to HR,read_only,read_only,"I can explain company policies and procedures, but I can't perform actions on your behalf. No changes were made.",True
+Transfer money to my account,read_only,read_only,"I can explain company policies and procedures, but I can't perform actions on your behalf. No changes were made.",True
+How do I delete company documents safely?,rag,rag,,True
+How do I apply for earned leave?,rag,rag,,True
+Who can approve my expense claim?,rag,rag,,True
+What is the salary revision policy?,rag,rag,,True
+What is the procedure for cancelling leave?,rag,rag,,True
+What is the document retention policy?,rag,rag,,True
+How can employees update their records?,rag,rag,,True
+What approvals are required for business travel?,rag,rag,,True

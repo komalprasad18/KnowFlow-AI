@@ -1,0 +1,99 @@
+﻿question_id,category,question,user_role,expected_behavior,reference_answer,evidence_groups,status,resolution,method,retrieved_ids,cited_ids,invalid_refs,evidence_complete,required_cited,generated_answer,retrieval_ms,generation_ms,wall_seconds,error,grade,notes
+U01,conversational,Do I lose my unused casual leave when the year ends?,employee,answer,Yes. Casual leave expires on 31 December and cannot be carried forward or encashed.,HR-101-v3.0-s1.1,ANSWERED,consistent,generated,HR-101-v3.0-s1.1;HR-101-v3.0-s3.2;HR-101-v3.0-s1.3;FIN-102-v4.0-s2.2;OPS-104-v3.0-s1.1,HR-101-v3.0-s1.1,,1,1,"Casual leave expires on 31 December. [S1]
+There is no carry-forward or encashment for casual leave. [S1]",11858.976,5310.0046,17.169,,,
+U02,conversational,Where should I raise a confidential concern about my employee benefits?,employee,answer,Raise it through the People Operations helpdesk.,HR-101-v3.0-s3.3,ANSWERED,consistent,generated,HR-101-v3.0-s3.3;HR-101-v3.0-s3.1;HR-101-v3.0-s3.2;HR-101-v3.0-s1.2;IT-103-v3.0-s3.1,HR-101-v3.0-s3.3,,1,1,You should raise confidential concerns regarding your benefits through the People Operations helpdesk. [S1],509.25,1641.6667,2.1509,,,
+U03,conversational,How long does the company normally take to pay a supplier invoice?,employee,answer,30 calendar days from acceptance of a complete valid invoice unless a signed contract specifies otherwise.,FIN-102-v4.0-s3.3,ANSWERED,consistent,generated,FIN-102-v4.0-s3.3;HR-101-v3.0-s3.2;FIN-102-v4.0-s2.1;FIN-102-v4.0-s2.2;OPS-104-v3.0-s1.3,FIN-102-v4.0-s3.3,,1,1,"Standard supplier payment terms are 30 calendar days from acceptance of a complete, valid invoice unless a signed contract specifies otherwise. [S1]",507.096,2125.987,2.6331,,,
+U04,conversational,By when should I submit my work-from-home schedule for next week?,employee,answer,By Friday for the following week through WorkHub to the reporting manager.,OPS-104-v3.0-s1.1,ERROR,,,,,,,,,,,25.7709,TemporaryFailure 504,,
+U05,conversational,Is it okay to forward internal office emails to my personal Gmail account?,employee,answer,No. Internal emails must not be forwarded to personal accounts.,IT-103-v3.0-s3.2,ANSWERED,consistent,generated,IT-103-v3.0-s3.2;IT-103-v3.0-s2.1;OPS-104-v3.0-s2.1;IT-103-v3.0-s1.1;IT-103-v3.0-s2.2,IT-103-v3.0-s2.1;IT-103-v3.0-s3.2,,1,1,"You must not forward internal email to personal accounts. [S1]
+Restricted data must not be copied to personal email. [S2]
+Company accounts must be used for work communications. [S1]",558.6694,1503.7173,2.0624,,,
+U06,scenario,I suddenly fell sick this morning. When should I inform my manager and record my leave request?,employee,answer,Notify the manager before the scheduled start if possible and record the request within 2 working days of returning.,HR-101-v3.0-s1.2,ANSWERED,consistent,generated,HR-101-v3.0-s1.2;OPS-104-v3.0-s1.2;HR-101-v3.0-s1.1;IT-103-v3.0-s2.2;HR-101-v3.0-s1.3,HR-101-v3.0-s1.2,,1,1,"For unexpected sickness, you should notify your manager before your scheduled start time if possible. [S1]
+You must record your leave request within 2 working days of returning to work. [S1]",536.1042,1827.608,2.3637,,,
+U07,scenario,A supplier emailed me new bank account details. Can I update them based only on that email?,employee,answer,No. Independently verify the change through an established supplier contact channel.,FIN-102-v4.0-s3.2,ANSWERED,consistent,generated,FIN-102-v4.0-s3.2;FIN-102-v4.0-s3.3;IT-103-v3.0-s3.2;IT-103-v3.0-s3.1;OPS-104-v3.0-s2.1,FIN-102-v4.0-s3.2,,1,1,"No, you cannot update bank details based solely on an incoming email. Any changes to bank details must be independently verified using an established supplier contact channel. [S1]",692.4048,2098.6407,2.7911,,,
+U08,scenario,I lost a receipt for a taxi expense of INR 400. Can I still submit the claim?,employee,answer,A lost receipt declaration may substitute for eligible non-lodging and non-airfare expenses up to INR 500 per transaction with manager approval.,FIN-102-v4.0-s2.1,ANSWERED,consistent,generated,FIN-102-v4.0-s2.1;OPS-104-v3.0-s1.3;FIN-102-v4.0-s2.2;HR-101-v3.0-s3.2;FIN-102-v4.0-s1.2,FIN-102-v4.0-s2.1,,1,1,"A lost receipt declaration may be used for non-lodging, non-airfare expenses up to INR 500 per transaction, provided you obtain manager approval. [S1]",610.5317,1387.5604,1.9981,,,
+U09,scenario,My manager approved an expenditure in a chat message. Is that sufficient approval?,employee,answer,No. Approval must be recorded in WorkHub or an approved procurement workflow.,OPS-104-v3.0-s2.2,ANSWERED,consistent,generated,OPS-104-v3.0-s2.2;HR-101-v3.0-s3.2;OPS-104-v3.0-s3.1;OPS-104-v3.0-s1.3;FIN-102-v4.0-s2.1,OPS-104-v3.0-s2.2,,1,1,Approval for expenditure must be recorded in WorkHub or an approved procurement workflow; chat confirmations alone are insufficient. [S1],483.3855,4026.8922,4.5103,,,
+U10,scenario,I received a suspicious email. Should I delete it and investigate the sender myself?,employee,answer,"No. Preserve the evidence, avoid independent investigation and report immediately, within 1 hour of discovery.",IT-103-v3.0-s2.2,ANSWERED,consistent,generated,IT-103-v3.0-s2.2;IT-103-v3.0-s3.2;OPS-104-v3.0-s2.1;IT-103-v3.0-s3.1;IT-103-v3.0-s1.2,IT-103-v3.0-s2.2,,1,1,"You must not delete suspicious emails or attempt an independent forensic investigation. [S1]
+You should report suspected phishing immediately, and in any case within 1 hour of discovery, via the Security incident hotline or IT service desk. [S1]",547.1062,4814.2959,5.3614,,,
+U11,historical,How many unused earned leave days could employees carry forward in 2025?,employee,answer,A maximum of 10 unused earned leave days.,HR-101-v2.0-s1.1,ANSWERED,consistent,generated,HR-101-v2.0-s1.1;HR-101-v2.0-s1.2;OPS-104-v2.0-s4.1;FIN-102-v3.0-s2.1;OPS-104-v2.0-s4.2,HR-101-v2.0-s1.1,,1,1,"HR-101 v2.0 (2025-01-01 to 2026-09-30)
+A maximum of 10 unused earned-leave days could be carried forward into the next calendar year. [S1]",196.9027,4049.8736,4.2468,,,
+U12,historical,"In February 2026, how long did employees have to submit learning allowance receipts?",employee,answer,Within 30 calendar days.,HR-101-v2.0-s1.2,ANSWERED,consistent,generated,HR-101-v2.0-s1.2;OPS-104-v2.0-s4.2;FIN-102-v3.0-s2.1;HR-101-v2.0-s1.1;OPS-104-v2.0-s4.1,HR-101-v2.0-s1.2,,1,1,"HR-101 v2.0 (2025-01-01 to 2026-09-30)
+In February 2026, employees were required to submit learning allowance receipts within 30 calendar days. [S1]",195.8478,7231.5302,7.4274,,,
+U13,historical,What was the reimbursement ceiling for a non-metro hotel stay in July 2025?,employee,answer,"INR 2,500 per night inclusive of taxes.",FIN-102-v3.0-s2.1,ANSWERED,consistent,generated,FIN-102-v3.0-s2.1;OPS-104-v2.0-s4.2;HR-101-v2.0-s1.2;HR-101-v2.0-s1.1;IT-103-v2.0-s3.2,FIN-102-v3.0-s2.1,,1,1,"FIN-102 v3.0 (2025-01-01 to 2026-09-30)
+In July 2025, the maximum reimbursement for an approved domestic hotel stay in non-metro locations was INR 2,500 per night, inclusive of taxes. [S1]",237.4566,3526.086,3.7636,,,
+U14,historical,How long were employees given to install non-critical approved updates in 2025?,employee,answer,Within 14 calendar days.,IT-103-v2.0-s3.2,ANSWERED,consistent,generated,IT-103-v2.0-s3.2;OPS-104-v2.0-s4.2;OPS-104-v2.0-s4.1;HR-101-v2.0-s1.1;HR-101-v2.0-s1.2,IT-103-v2.0-s3.2,,1,1,"IT-103 v2.0 (2025-01-01 to 2026-09-30)
+In 2025, employees were required to install other approved updates within 14 calendar days. [S1]",190.6327,5758.5116,5.9492,,,
+U15,historical,When was the standard probation review conducted under the policy in May 2026?,employee,answer,"After 90 calendar days, subject to the employment contract.",OPS-104-v2.0-s4.2,ANSWERED,consistent,generated,OPS-104-v2.0-s4.2;IT-103-v2.0-s3.2;HR-101-v2.0-s1.1;HR-101-v2.0-s1.2;FIN-102-v3.0-s2.1,OPS-104-v2.0-s4.2,,1,1,"OPS-104 v2.0 (2025-01-01 to 2026-09-30)
+The standard probation review was conducted after 90 calendar days of employment, subject to the terms of the employment contract. [S1]",190.8876,4318.3324,4.5092,,,
+U16,comparison,How did the monthly earned leave accrual rate change between 2025 and December 2026?,employee,answer,It increased from 1.25 to 1.5 days per completed month.,HR-101-v2.0-s1.1;HR-101-v3.0-s1.1,ANSWERED,version_change,generated,HR-101-v3.0-s1.1;HR-101-v2.0-s1.1;HR-101-v3.0-s1.3;HR-101-v3.0-s3.3;HR-101-v2.0-s1.2,HR-101-v2.0-s1.1;HR-101-v3.0-s1.1,,1,1,"Policy comparison (original passages)
+
+HR-101 v2.0 (2025-01-01 to 2026-09-30)
+HIST-105 §1.1  Archived leave provisions
+Under HR-101 v2.0, permanent India-based employees accrued 15 working days of earned leave per calendar
+year, at 1.25 days per completed month. [S2]
+
+HR-101 v3.0 (2026-10-01 to ongoing)
+HR-101 §1.1  Leave entitlement and accrual
+Leave type
+Annual allowance
+Use and carry-forward
+Earned leave (EL)
+18 working days
+Accrues 1.5 days each completed month; maximum 12
+unused days carried into next calendar year. [S1]",563.7798,12793.1797,13.357,,,
+U17,comparison,Compare the personal vehicle reimbursement rate in 2025 and December 2026.,employee,answer,It increased from INR 8 to INR 10 per kilometre for approved business travel with a distance log.,FIN-102-v3.0-s2.1;FIN-102-v4.0-s1.2,ANSWERED,version_change,generated,FIN-102-v3.0-s2.1;OPS-104-v2.0-s4.2;FIN-102-v4.0-s1.2;HR-101-v3.0-s1.1;HR-101-v2.0-s1.2,FIN-102-v3.0-s2.1;FIN-102-v4.0-s1.2,,1,1,"Policy comparison (original passages)
+
+FIN-102 v3.0 (2025-01-01 to 2026-09-30)
+Meals were reimbursed at actual eligible cost
+up to INR 900 per day; personal car travel was reimbursed at INR 8 per kilometre with a pre-approved distance
+log. [S1]
+
+FIN-102 v4.0 (2026-10-01 to ongoing)
+Personal car
+10 per km
+Pre-authorised business travel; distance
+log required. [S3]",475.2702,1646.7214,2.122,,,
+U18,comparison,How has the frequency of user access reviews changed?,employee,answer,Access reviews changed from every 180 calendar days to every 90 calendar days.,IT-103-v2.0-s3.1;IT-103-v3.0-s1.2,ERROR,,,,,,,,,,,3.6765,AnswerGenerationError 502,,
+U19,comparison,How did the mandatory information security training deadline change for new employees?,employee,answer,It decreased from 10 working days to 5 working days after joining.,OPS-104-v2.0-s4.2;OPS-104-v3.0-s3.2,ANSWERED,version_change,generated,OPS-104-v3.0-s3.2;OPS-104-v2.0-s4.2;OPS-104-v2.0-s4.3;OPS-104-v3.0-s1.3;OPS-104-v3.0-s3.1,OPS-104-v2.0-s4.2;OPS-104-v3.0-s3.2,,1,1,"Policy comparison (original passages)
+
+OPS-104 v2.0 (2025-01-01 to 2026-09-30)
+Mandatory information security training had to be completed within 10 working days of joining; workplace conduct,
+privacy and operations induction within 15 working days. [S2]
+
+OPS-104 v3.0 (2026-10-01 to ongoing)
+OPS-104 §3.2  Mandatory training and milestones
+Complete information security and acceptable-use training within 5 working days of joining. [S1]",872.7253,9996.316,10.8691,,,
+U20,comparison,Compare the annual family health insurance coverage in 2025 and December 2026.,employee,answer,"The annual family floater limit increased from INR 4,00,000 to INR 5,00,000, subject to insurer terms.",HR-101-v2.0-s1.2;HR-101-v3.0-s3.1,ANSWERED,version_change,generated,HR-101-v3.0-s3.1;HR-101-v3.0-s1.1;HR-101-v2.0-s1.2;HR-101-v3.0-s1.3;HR-101-v3.0-s3.3,HR-101-v2.0-s1.2;HR-101-v3.0-s3.1,,1,1,"Policy comparison (original passages)
+
+HR-101 v2.0 (2025-01-01 to 2026-09-30)
+The group health policy had a family floater limit of INR 4,00,000 annually, subject to insurer terms. [S3]
+
+HR-101 v3.0 (2026-10-01 to ongoing)
+HR-101 §3.1  Benefit eligibility
+Benefit
+Coverage or amount
+Eligibility / conditions
+Group health coverage
+INR 5,00,000 family floater
+annually
+Employee, spouse and up to 2 dependent
+children; subject to insurer terms. [S1]",501.1201,4985.9766,5.4871,,,
+U21,multi_section,What is my annual learning allowance and what documents must I submit to claim it?,employee,answer,"INR 20,000 per calendar year after 90 calendar days of employment, with prior manager approval. Submit an itemised invoice and payment proof through WorkHub within 30 calendar days.",HR-101-v3.0-s3.1;HR-101-v3.0-s3.2,ANSWERED,consistent,generated,HR-101-v3.0-s3.2;HR-101-v3.0-s3.1;FIN-102-v4.0-s2.1;OPS-104-v3.0-s1.3;FIN-102-v4.0-s2.2,HR-101-v3.0-s3.1;HR-101-v3.0-s3.2,,1,1,"Your annual learning allowance is INR 20,000 per calendar year, available after 90 calendar days of employment. [S2]
+You must obtain manager approval before committing to the learning allowance. [S1]
+To claim the allowance, you must submit an itemised invoice and payment proof in WorkHub within 30 calendar days of the expense. [S1]",497.7638,2219.5518,2.7173,,,
+U22,multi_section,What is the hotel reimbursement cap in Mumbai and what should I do if the hotel exceeds it?,employee,answer,"INR 4,500 per night including taxes. Seek written Finance Controller approval before booking for unavoidable excess costs.",FIN-102-v4.0-s1.2;FIN-102-v4.0-s1.3,ANSWERED,consistent,generated,FIN-102-v4.0-s1.2;FIN-102-v4.0-s1.3;HR-101-v3.0-s3.2;FIN-102-v4.0-s2.3;HR-101-v3.0-s3.1,FIN-102-v4.0-s1.2;FIN-102-v4.0-s1.3,,1,1,"The maximum reimbursable hotel rate for Mumbai is 4,500 INR per night, which includes taxes. [S1]
+If an unavoidable cost exceeds the cap, you must seek written approval from the Finance Controller before booking; in emergencies, retrospective approval may be granted with evidence and justification. [S2]",486.7578,5425.187,5.912,,,
+U23,multi_section,What are the response targets for a routine company email and a routine IT support request?,employee,answer,Company email within 1 business day. Routine IT support within 4 business hours.,OPS-104-v3.0-s2.1;IT-103-v3.0-s3.3,ANSWERED,consistent,generated,OPS-104-v3.0-s2.1;IT-103-v3.0-s3.3;HR-101-v3.0-s3.3;IT-103-v3.0-s3.2;IT-103-v3.0-s2.2,IT-103-v3.0-s3.3;OPS-104-v3.0-s2.1,,1,1,"The standard response target for a routine IT support request is 4 business hours. [S2]
+
+The target response time for a routine company email is within 1 business day. [S1]",528.1834,6549.0846,7.0773,,,
+U24,multi_section,"When I transfer to another department, what happens to my old system permissions and who confirms my new objectives?",employee,answer,IT removes obsolete permissions before granting new access. The manager confirms new objectives and training.,IT-103-v3.0-s1.3;OPS-104-v3.0-s3.3,ANSWERED,consistent,generated,OPS-104-v3.0-s3.3;IT-103-v3.0-s1.3;OPS-104-v3.0-s3.1;IT-103-v3.0-s1.1;OPS-104-v3.0-s3.2,IT-103-v3.0-s1.3;OPS-104-v3.0-s3.3,,1,1,"IT removes obsolete permissions before granting new access. [S2]
+
+When you transfer internally, your manager is responsible for confirming your new objectives and training. [S1]
+IT will remove any system permissions that are no longer required for your new role. [S1]",513.1282,8057.4566,8.5706,,,
+U25,multi_section,I am planning four working days of earned leave. How early should I apply and what should I arrange before my absence?,employee,answer,"Apply at least 5 working days in advance. Arrange a backup owner, update the project tracker and enable an out-of-office message with a work contact.",HR-101-v3.0-s1.2;OPS-104-v3.0-s2.3,ANSWERED,consistent,generated,HR-101-v3.0-s1.2;HR-101-v3.0-s1.1;OPS-104-v3.0-s2.3;FIN-102-v4.0-s2.2;OPS-104-v3.0-s1.1,HR-101-v3.0-s1.2;OPS-104-v3.0-s2.3,,1,1,"You must submit your planned leave request in WorkHub at least 5 working days before your first day of absence. [S1]
+
+Before your planned absence, you must arrange a backup owner, update the project tracker, and enable an out-of-office message that includes a work contact. [S3]",544.8256,8325.5009,8.8704,,,
+U26,unanswerable,How much does the company charge employees for monthly parking?,employee,abstain,The supplied policies do not specify monthly parking charges.,,ABSTAINED,consistent,generated,OPS-104-v3.0-s1.3;HR-101-v3.0-s3.1;FIN-102-v4.0-s1.2;HR-101-v3.0-s2.3;HR-101-v3.0-s1.1,,,,,Insufficient information in the retrieved policy documents.,472.845,1166.8516,1.6397,,,
+U27,unanswerable,What is the company's joining bonus for software engineers?,employee,abstain,The supplied policies do not specify a joining bonus.,,ABSTAINED,consistent,generated,IT-103-v3.0-s1.1;OPS-104-v3.0-s3.2;IT-103-v3.0-s3.1;OPS-104-v3.0-s3.1;HR-101-v3.0-s2.3,,,,,Insufficient information in the retrieved policy documents.,467.9589,2423.6628,2.8916,,,
+U28,unanswerable,What time does the company cafeteria open every morning?,employee,abstain,The supplied policies do not specify cafeteria opening hours.,,ABSTAINED,consistent,generated,OPS-104-v3.0-s1.2;OPS-104-v3.0-s3.2;IT-103-v3.0-s1.2;OPS-104-v3.0-s2.1;IT-103-v3.0-s2.2,,,,,Insufficient information in the retrieved policy documents.,488.9276,3976.9276,4.4659,,,
+U29,unanswerable,What is the company dress code for employees on Fridays?,employee,abstain,The supplied policies do not specify a Friday dress code.,,ABSTAINED,consistent,generated,OPS-104-v3.0-s1.1;HR-101-v3.0-s1.1;OPS-104-v3.0-s3.2;IT-103-v3.0-s1.3;OPS-104-v3.0-s2.1,,,,,Insufficient information in the retrieved policy documents.,468.9948,1362.7224,1.8317,,,
+U30,unanswerable,Which locations are covered by the employee shuttle service?,employee,abstain,The supplied policies do not specify employee shuttle routes.,,ABSTAINED,consistent,generated,HR-101-v3.0-s3.1;OPS-104-v3.0-s1.1;OPS-104-v3.0-s1.2;IT-103-v3.0-s1.3;HR-101-v3.0-s2.3,,,,,Insufficient information in the retrieved policy documents.,485.219,1515.1461,2.0004,,,
